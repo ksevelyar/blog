@@ -1,23 +1,16 @@
 {
   inputs = {
-    nixpkgs.url = "github:nixos/nixpkgs/nixos-26.05";
-
-    rust-overlay.url = "github:oxalica/rust-overlay";
-    rust-overlay.inputs.nixpkgs.follows = "nixpkgs";
+    nixpkgs.url = "github:nixos/nixpkgs/nixos-26.11";
   };
 
   outputs = {
     nixpkgs,
-    rust-overlay,
     flake-utils,
     ...
   }:
     flake-utils.lib.eachDefaultSystem (
       system: let
-        overlays = [(import rust-overlay)];
-        pkgs = import nixpkgs {
-          inherit system overlays;
-        };
+        pkgs = import nixpkgs {inherit system;};
         cargoToml = pkgs.lib.importTOML ./Cargo.toml;
       in
         with pkgs; {
@@ -31,11 +24,12 @@
 
           devShells.default = mkShell {
             buildInputs = [
-              (rust-bin.stable.latest.default.override {
-                extensions = ["rust-src"];
-                targets = ["wasm32-unknown-unknown"];
-              })
+              cargo
+              rustc
+              rustfmt
+              clippy
               rust-analyzer
+              lld
               wasm-bindgen-cli
               cargo-watch
               miniserve
