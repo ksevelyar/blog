@@ -1,8 +1,11 @@
 [package]
-name = "visual-captcha-solver"
+name = "captcha-solver"
 version = "0.1.0"
 edition = "2024"
 autobins = false
+
+[lib]
+crate-type = ["cdylib", "rlib"]
 
 [features]
 training = ["burn/optim", "dep:rand", "dep:rand_chacha", "dep:serde", "dep:serde_json"]
@@ -10,6 +13,9 @@ rocm = ["training", "burn/rocm"]
 
 [dependencies]
 burn = { version = "=0.22.1", default-features = false, features = ["std", "flex"] }
+
+[target.'cfg(target_arch = "wasm32")'.dependencies]
+wasm-bindgen = "=0.2.130"
 
 [target.'cfg(not(target_arch = "wasm32"))'.dependencies]
 rand = { version = "0.9", optional = true }
@@ -19,12 +25,12 @@ serde_json = { version = "1", optional = true }
 
 [[bin]]
 name = "training"
+path = "src/bin/training.rs"
 required-features = ["training"]
-
-[[bin]]
-name = "whole_training"
-required-features = ["training"]
+test = false
 
 [lints.clippy]
 pedantic = { level = "warn", priority = -1 }
 missing_errors_doc = "allow"
+missing_panics_doc = "allow"
+must_use_candidate = "allow"

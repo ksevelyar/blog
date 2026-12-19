@@ -1,0 +1,13 @@
+{
+  "training_samples": 16384,
+  "validation_samples": 2048,
+  "test_samples": 4096,
+  "training_seed": 74101,
+  "validation_seed": 74102,
+  "test_seed": 74113,
+  "model_seed": 42,
+  "epochs": 1350,
+  "batch_size": 64,
+  "learning_rate": 0.0005,
+  "fixed_training_samples": false
+}

@@ -59,10 +59,10 @@
               cargo clippy --all-features --workspace -- -D warnings
               cargo test --workspace --all-features
             else
-              cargo clippy --all-features --workspace --exclude visual-captcha-solver -- -D warnings
-              cargo clippy -p visual-captcha-solver --features training -- -D warnings
-              cargo test --workspace --all-features --exclude visual-captcha-solver
-              cargo test -p visual-captcha-solver --features training
+              cargo clippy --all-features --workspace --exclude captcha-solver -- -D warnings
+              cargo clippy -p captcha-solver --features training -- -D warnings
+              cargo test --workspace --all-features --exclude captcha-solver
+              cargo test -p captcha-solver --features training
             fi
             cargo run
             nix build
@@ -77,7 +77,13 @@
             lockFile = ./Cargo.lock;
             outputHashes."tracel-llvm-bundler-23.1.0-4" = "sha256-9rBQTYE3xUFRyMbo0I017t1AE4I/s9UqQbvrEo7+KnM=";
           };
+          nativeBuildInputs = [pkgs.lld pkgs.wasm-bindgen-cli];
           doCheck = false;
+          installPhase = ''
+            runHook preInstall
+            SOURCE="$PWD/posts" OUTPUT="$out" SITE_URL="https://ksevelyar.dev" target/${pkgs.stdenv.hostPlatform.rust.rustcTarget}/release/blog
+            runHook postInstall
+          '';
         };
 
         devShells.default = pkgs.mkShell {

@@ -2,63 +2,19 @@ use std::{error::Error, fs, io::Cursor, path::Path};
 
 use burn::{
     module::Module,
-    nn::{
-        Linear, LinearConfig, Relu,
-        conv::{Conv2d, Conv2dConfig},
-        loss::CrossEntropyLoss,
-        pool::{AdaptiveAvgPool2d, AdaptiveAvgPool2dConfig},
-    },
+    nn::loss::CrossEntropyLoss,
     optim::{AdamConfig, GradientsParams, ModuleOptimizer},
     prelude::*,
     store::ModuleRecord,
 };
+use captcha_solver::{
+    Captcha, SYMBOLS,
+    captcha_model::{CLASSES, CaptchaModel, LENGTH, create_input_tensor, decode_answer},
+    generate,
+};
 use rand::{RngCore, SeedableRng};
 use rand_chacha::ChaCha8Rng;
 use serde::{Deserialize, Serialize};
-use visual_captcha_solver::{Captcha, HEIGHT, SYMBOLS, WIDTH, generate};
-
-const LENGTH: usize = 5;
-const CLASSES: usize = SYMBOLS.len();
-
-#[derive(Module, Debug)]
-struct WholeModel {
-    first: Conv2d,
-    second: Conv2d,
-    third: Conv2d,
-    pool: AdaptiveAvgPool2d,
-    hidden: Linear,
-    output: Linear,
-    activation: Relu,
-}
-
-impl WholeModel {
-    fn new(device: &Device) -> Self {
-        Self {
-            first: Conv2dConfig::new([1, 16], [3, 3])
-                .with_stride([2, 2])
-                .init(device),
-            second: Conv2dConfig::new([16, 32], [3, 3])
-                .with_stride([2, 2])
-                .init(device),
-            third: Conv2dConfig::new([32, 64], [3, 3]).init(device),
-            pool: AdaptiveAvgPool2dConfig::new([4, 24]).init(),
-            hidden: LinearConfig::new(64 * 4 * 24, 256).init(device),
-            output: LinearConfig::new(256, LENGTH * CLASSES).init(device),
-            activation: Relu::new(),
-        }
-    }
-
-    fn forward(&self, images: Tensor<4>) -> Tensor<3> {
-        let count = images.dims()[0];
-        let images = self.activation.forward(self.first.forward(images));
-        let images = self.activation.forward(self.second.forward(images));
-        let images = self.activation.forward(self.third.forward(images));
-        let images = self.pool.forward(images).reshape([count, 64 * 4 * 24]);
-        self.output
-            .forward(self.activation.forward(self.hidden.forward(images)))
-            .reshape([count, LENGTH, CLASSES])
-    }
-}
 
 #[derive(Deserialize, Serialize)]
 struct Settings {
@@ -116,28 +72,12 @@ fn sample(random: &mut ChaCha8Rng) -> Result<Captcha, Box<dyn Error>> {
     Ok(generate(&mut Cursor::new(bytes))?)
 }
 
-fn dataset(seed: u64, count: u32) -> Result<Vec<Captcha>, Box<dyn Error>> {
+fn generate_dataset(seed: u64, count: u32) -> Result<Vec<Captcha>, Box<dyn Error>> {
     let mut random = ChaCha8Rng::seed_from_u64(seed);
     (0..count).map(|_| sample(&mut random)).collect()
 }
 
-fn images(samples: &[Captcha], device: &Device) -> Tensor<4> {
-    let pixels: Vec<f32> = samples
-        .iter()
-        .flat_map(|sample| {
-            sample
-                .pixels
-                .iter()
-                .map(|pixel| 1.0 - f32::from(*pixel) / 255.0)
-        })
-        .collect();
-    Tensor::from_data(
-        TensorData::new(pixels, [samples.len(), 1, HEIGHT, WIDTH]),
-        device,
-    )
-}
-
-fn targets(samples: &[Captcha], device: &Device) -> Result<Tensor<1, Int>, Box<dyn Error>> {
+fn create_targets(samples: &[Captcha], device: &Device) -> Result<Tensor<1, Int>, Box<dyn Error>> {
     let indices: Vec<i64> = samples
         .iter()
         .flat_map(|sample| sample.answer.bytes())
@@ -158,9 +98,17 @@ fn targets(samples: &[Captcha], device: &Device) -> Result<Tensor<1, Int>, Box<d
 fn summarize(answers: &[(String, String)]) -> Result<Evaluation, Box<dyn Error>> {
     let mut position_correct = [0; LENGTH];
     let mut correct_per_answer = [0; LENGTH + 1];
-    let mut counts = vec![(0_u32, 0_u32, 0_u32); CLASSES];
-    let mut position_samples = vec![[0_u32; LENGTH]; CLASSES];
-    let mut position_correct_by_symbol = vec![[0_u32; LENGTH]; CLASSES];
+    let mut symbols: Vec<_> = SYMBOLS
+        .chars()
+        .map(|symbol| SymbolMetrics {
+            symbol,
+            samples: 0,
+            correct: 0,
+            predicted: 0,
+            position_samples: [0; LENGTH],
+            position_correct: [0; LENGTH],
+        })
+        .collect();
     let mut confusions = vec![vec![0_u32; CLASSES]; CLASSES];
     let mut always_a_correct = 0;
     for (answer, prediction) in answers {
@@ -178,13 +126,13 @@ fn summarize(answers: &[(String, String)]) -> Result<Evaluation, Box<dyn Error>>
                 .bytes()
                 .position(|symbol| symbol == predicted)
                 .ok_or("unknown prediction")?;
-            counts[expected_index].0 += 1;
-            position_samples[expected_index][position] += 1;
-            counts[predicted_index].2 += 1;
+            symbols[expected_index].samples += 1;
+            symbols[expected_index].position_samples[position] += 1;
+            symbols[predicted_index].predicted += 1;
             always_a_correct += u32::from(expected == b'a');
             if expected == predicted {
-                counts[expected_index].1 += 1;
-                position_correct_by_symbol[expected_index][position] += 1;
+                symbols[expected_index].correct += 1;
+                symbols[expected_index].position_correct[position] += 1;
                 position_correct[position] += 1;
                 correct += 1;
             } else {
@@ -206,24 +154,6 @@ fn summarize(answers: &[(String, String)]) -> Result<Evaluation, Box<dyn Error>>
         }
     }
     errors.sort_by_key(|error| std::cmp::Reverse(error.count));
-    let symbols = SYMBOLS
-        .chars()
-        .zip(counts)
-        .zip(position_samples)
-        .zip(position_correct_by_symbol)
-        .map(
-            |(((symbol, (samples, correct, predicted)), position_samples), position_correct)| {
-                SymbolMetrics {
-                    symbol,
-                    samples,
-                    correct,
-                    predicted,
-                    position_samples,
-                    position_correct,
-                }
-            },
-        )
-        .collect();
     Ok(Evaluation {
         samples: u32::try_from(answers.len())?,
         solved: correct_per_answer[LENGTH],
@@ -237,7 +167,7 @@ fn summarize(answers: &[(String, String)]) -> Result<Evaluation, Box<dyn Error>>
 }
 
 fn evaluate(
-    model: &WholeModel,
+    model: &CaptchaModel,
     device: &Device,
     samples: &[Captcha],
     batch_size: usize,
@@ -245,20 +175,11 @@ fn evaluate(
     let mut answers = Vec::with_capacity(samples.len());
     for batch in samples.chunks(batch_size) {
         let scores = model
-            .forward(images(batch, device))
+            .forward(create_input_tensor(batch, device))
             .reshape([batch.len() * LENGTH, CLASSES]);
         let indices = scores.argmax(1).try_into_data()?.try_to_vec::<i32>()?;
         for (sample, indices) in batch.iter().zip(indices.as_chunks::<LENGTH>().0) {
-            let mut prediction = String::new();
-            for index in indices {
-                prediction.push(char::from(
-                    *SYMBOLS
-                        .as_bytes()
-                        .get(usize::try_from(*index)?)
-                        .ok_or("invalid model prediction")?,
-                ));
-            }
-            answers.push((sample.answer.clone(), prediction));
+            answers.push((sample.answer.clone(), decode_answer(indices)?));
         }
     }
     summarize(&answers)
@@ -283,7 +204,7 @@ fn validate(settings: &Settings) -> Result<(), Box<dyn Error>> {
 
 fn save_checkpoint(
     output: &Path,
-    model: WholeModel,
+    model: CaptchaModel,
     optimizer: &ModuleOptimizer,
     epoch: u32,
     random: &ChaCha8Rng,
@@ -302,11 +223,11 @@ fn save_checkpoint(
 
 fn train_epoch(
     settings: &Settings,
-    mut model: WholeModel,
+    mut model: CaptchaModel,
     optimizer: &mut ModuleOptimizer,
     random: &mut ChaCha8Rng,
     device: &Device,
-) -> Result<(WholeModel, f64), Box<dyn Error>> {
+) -> Result<(CaptchaModel, f64), Box<dyn Error>> {
     let loss_function = CrossEntropyLoss::new(None, device);
     let mut total_loss = 0.0;
     let mut remaining = settings.training_samples;
@@ -316,9 +237,9 @@ fn train_epoch(
             .map(|_| sample(random))
             .collect::<Result<_, _>>()?;
         let scores = model
-            .forward(images(&batch, device))
+            .forward(create_input_tensor(&batch, device))
             .reshape([batch.len() * LENGTH, CLASSES]);
-        let loss = loss_function.forward(scores, targets(&batch, device)?);
+        let loss = loss_function.forward(scores, create_targets(&batch, device)?);
         total_loss += f64::from(loss.clone().detach().try_into_scalar::<f32>()?) * f64::from(count);
         let gradients = GradientsParams::from_grads(loss.backward(), &model);
         model = optimizer.step(settings.learning_rate, model, gradients);
@@ -327,7 +248,10 @@ fn train_epoch(
     Ok((model, total_loss / f64::from(settings.training_samples)))
 }
 
-fn resume_state(settings: &Settings, previous: &Path) -> Result<TrainingState, Box<dyn Error>> {
+fn load_resume_state(
+    settings: &Settings,
+    previous: &Path,
+) -> Result<TrainingState, Box<dyn Error>> {
     let saved: Settings = serde_json::from_slice(&fs::read(previous.join("settings.json"))?)?;
     let state: TrainingState =
         serde_json::from_slice(&fs::read(previous.join("training-state.json"))?)?;
@@ -354,19 +278,19 @@ fn train(settings: &Settings, output: &Path, resume: Option<&Path>) -> Result<()
         output.join("settings.json"),
         serde_json::to_string_pretty(settings)?,
     )?;
-    let validation = dataset(settings.validation_seed, settings.validation_samples)?;
+    let validation = generate_dataset(settings.validation_seed, settings.validation_samples)?;
     let device = Device::default();
     println!("device: {device:?}");
     device.seed(settings.model_seed);
     let training_device = device.clone().autodiff();
-    let mut model = WholeModel::new(&training_device);
+    let mut model = CaptchaModel::new(&training_device);
     println!("parameters: {}", model.num_params());
     let mut optimizer = AdamConfig::new().init();
     let mut random = ChaCha8Rng::seed_from_u64(settings.training_seed);
     let mut best = (0_u32, 0_u32);
     let mut start_epoch = 0;
     if let Some(previous) = resume {
-        let state = resume_state(settings, previous)?;
+        let state = load_resume_state(settings, previous)?;
         model = model.load_record(ModuleRecord::load(previous.join("weights.bpk"))?);
         optimizer = optimizer.load(previous.join("optimizer.bpk"))?;
         random.set_word_pos(state.random_word_position.parse()?);
@@ -415,8 +339,8 @@ fn test(output: &Path) -> Result<(), Box<dyn Error>> {
     validate(&settings)?;
     let device = Device::default();
     let model =
-        WholeModel::new(&device).load_record(ModuleRecord::load(output.join("weights.bpk"))?);
-    let samples = dataset(settings.test_seed, settings.test_samples)?;
+        CaptchaModel::new(&device).load_record(ModuleRecord::load(output.join("weights.bpk"))?);
+    let samples = generate_dataset(settings.test_seed, settings.test_samples)?;
     let result = evaluate(&model, &device, &samples, settings.batch_size)?;
     println!(
         "test: {}/{} answers; {}/{} characters; position counts {:?}",
@@ -433,7 +357,7 @@ fn test(output: &Path) -> Result<(), Box<dyn Error>> {
 fn main() -> Result<(), Box<dyn Error>> {
     let args: Vec<_> = std::env::args_os().skip(1).collect();
     match args.as_slice() {
-        [command, settings, output] if command == "train" => {
+        [command, settings, output] if command == "start" => {
             let settings: Settings = serde_json::from_slice(&fs::read(settings)?)?;
             train(&settings, Path::new(output), None)
         }
@@ -442,88 +366,6 @@ fn main() -> Result<(), Box<dyn Error>> {
             train(&settings, Path::new(output), Some(Path::new(previous)))
         }
         [command, output] if command == "test" => test(Path::new(output)),
-        _ => Err("usage: whole_training train <settings.json> <new-output> | whole_training resume <previous-output> <settings.json> <new-output> | whole_training test <output>".into()),
-    }
-}
-
-#[cfg(test)]
-mod tests {
-    use std::fs;
-
-    use super::{WholeModel, images, summarize};
-    use burn::{module::Module, prelude::*, store::ModuleRecord};
-    use visual_captcha_solver::{Captcha, HEIGHT, WIDTH};
-
-    #[test]
-    fn preprocessor_normalizes_a_complete_image() {
-        let mut pixels = [255; WIDTH * HEIGHT];
-        pixels[..3].copy_from_slice(&[0, 128, 255]);
-        let sample = Captcha {
-            pixels,
-            answer: "abcda".to_owned(),
-        };
-        let tensor = images(&[sample], &Device::flex());
-        assert_eq!(tensor.dims(), [1, 1, HEIGHT, WIDTH]);
-        let values = tensor.into_data().try_to_vec::<f32>().unwrap();
-        assert_eq!(&values[..3], &[1.0, 1.0 - 128.0 / 255.0, 0.0]);
-    }
-
-    #[test]
-    fn evaluator_counts_answers_and_positions() {
-        let answers = [
-            ("abcda", "abcda"),
-            ("fhhia", "fhhia"),
-            ("abcda", "abcdb"),
-            ("fhhia", "abcda"),
-        ]
-        .map(|(answer, prediction)| (answer.to_owned(), prediction.to_owned()));
-        let metrics = summarize(&answers).unwrap();
-        assert_eq!(metrics.samples, 4);
-        assert_eq!(metrics.solved, 2);
-        assert_eq!(metrics.correct_characters, 15);
-        assert_eq!(metrics.position_correct, [3; 5]);
-        assert_eq!(metrics.correct_per_answer, [0, 1, 0, 0, 1, 2]);
-        let a = metrics
-            .symbols
-            .iter()
-            .find(|symbol| symbol.symbol == 'a')
-            .unwrap();
-        assert_eq!(a.position_samples, [2, 0, 0, 0, 4]);
-        assert_eq!(a.position_correct, [2, 0, 0, 0, 3]);
-    }
-
-    #[test]
-    fn saved_model_produces_the_same_scores() {
-        let device = Device::flex();
-        let sample = Captcha {
-            pixels: [255; WIDTH * HEIGHT],
-            answer: "abcda".to_owned(),
-        };
-        let model = WholeModel::new(&device);
-        let expected = model
-            .forward(images(&[sample], &device))
-            .into_data()
-            .try_to_vec::<f32>()
-            .unwrap();
-        let path = std::env::temp_dir().join(format!("whole-model-{}.bpk", std::process::id()));
-        model.into_record().save(&path).unwrap();
-        let model = WholeModel::new(&device).load_record(ModuleRecord::load(&path).unwrap());
-        let sample = Captcha {
-            pixels: [255; WIDTH * HEIGHT],
-            answer: "abcda".to_owned(),
-        };
-        let actual = model
-            .forward(images(&[sample], &device))
-            .into_data()
-            .try_to_vec::<f32>()
-            .unwrap();
-        fs::remove_file(path).unwrap();
-        assert_eq!(expected.len(), 5 * visual_captcha_solver::SYMBOLS.len());
-        assert!(
-            expected
-                .iter()
-                .zip(actual)
-                .all(|(expected, actual)| (expected - actual).abs() <= 0.000_001)
-        );
+        _ => Err("usage: training start <settings.json> <new-output> | training resume <previous-output> <settings.json> <new-output> | training test <output>".into()),
     }
 }

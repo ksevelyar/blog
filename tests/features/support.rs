@@ -27,9 +27,16 @@ impl TemporarySite {
             .expect("the temporary assets directory should be created");
 
         let project_assets_directory = PathBuf::from(env!("CARGO_MANIFEST_DIR")).join("assets");
-        for asset_filename in ["blog.css", "index.html"] {
+        for asset_filename in [
+            "blog.css",
+            "index.html",
+            "wasm/captcha/bootstrap.js",
+            "wasm/captcha/worker.js",
+        ] {
             let source_asset_path = project_assets_directory.join(asset_filename);
             let temporary_asset_path = assets_directory.join(asset_filename);
+            fs::create_dir_all(temporary_asset_path.parent().expect("asset parent"))
+                .expect("asset directory should be created");
             fs::copy(&source_asset_path, &temporary_asset_path)
                 .expect("project assets should be copied to the temporary site");
         }
@@ -54,7 +61,7 @@ impl TemporarySite {
         Command::new(env!("CARGO_BIN_EXE_blog"))
             .env("SOURCE", &self.posts)
             .env("OUTPUT", &self.output)
-            .env("SITE_URL", "https://ksevelyar.rusty-cluster.net")
+            .env("SITE_URL", "https://ksevelyar.dev")
             .output()
             .expect("the site generator process should start")
     }

@@ -3,8 +3,13 @@ name = "blog"
 version = "0.1.0"
 edition = "2024"
 
+[[bin]]
+name = "blog"
+path = "src/main.rs"
+test = false
+
 [workspace]
-members = ["components/circle", "components/visual-captcha-solver"]
+members = ["components/captcha-solver"]
 resolver = "3"
 
 [patch.crates-io]
@@ -13,6 +18,8 @@ tracel-llvm-bundler = { git = "https://github.com/tracel-ai/tracel-llvm", rev = 
 [lints.clippy]
 pedantic = { level = "warn", priority = -1 }
 missing_errors_doc = "allow"
+missing_panics_doc = "allow"
+must_use_candidate = "allow"
 
 [dependencies]
 jiff = { version = "0.2", default-features = false, features = ["std"] }

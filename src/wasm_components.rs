@@ -9,14 +9,15 @@ pub struct WasmComponent {
     pub wasm_binary_path: PathBuf,
 }
 
-pub fn build_circle_component() -> Result<WasmComponent> {
+pub fn build_captcha_component() -> Result<WasmComponent> {
     let project_directory = PathBuf::from(env!("CARGO_MANIFEST_DIR"));
-    let component_manifest_path = project_directory.join("components/circle/Cargo.toml");
+    let component_manifest_path = project_directory.join("components/captcha-solver/Cargo.toml");
     let target_directory = std::env::var_os("CARGO_TARGET_DIR")
         .map_or_else(|| project_directory.join("target"), PathBuf::from);
-    let component_wasm_path =
-        target_directory.join("wasm32-unknown-unknown/release/circle_component.wasm");
-    let binding_output_directory = target_directory.join("generated/wasm/circle");
+    let component_wasm_path = target_directory
+        .join("wasm32-unknown-unknown/release")
+        .join("captcha_solver.wasm");
+    let binding_output_directory = target_directory.join("generated/wasm/captcha");
 
     run_command(
         Command::new("cargo")
@@ -24,8 +25,8 @@ pub fn build_circle_component() -> Result<WasmComponent> {
             .arg("--locked")
             .arg("--manifest-path")
             .arg(&component_manifest_path)
-            .args(["--target", "wasm32-unknown-unknown", "--release"]),
-        "failed to compile the circle component for wasm32-unknown-unknown",
+            .args(["--target", "wasm32-unknown-unknown", "--release", "--lib"]),
+        "failed to compile the CAPTCHA component for wasm32-unknown-unknown",
     )?;
 
     if binding_output_directory.exists() {
@@ -50,14 +51,14 @@ pub fn build_circle_component() -> Result<WasmComponent> {
             .arg("--out-dir")
             .arg(&binding_output_directory)
             .arg("--out-name")
-            .arg("circle")
+            .arg("captcha")
             .arg(&component_wasm_path),
-        "failed to generate browser JavaScript bindings for the circle component",
+        "failed to generate browser JavaScript bindings for the CAPTCHA component",
     )?;
 
     let wasm_component = WasmComponent {
-        javascript_bindings_path: binding_output_directory.join("circle.js"),
-        wasm_binary_path: binding_output_directory.join("circle_bg.wasm"),
+        javascript_bindings_path: binding_output_directory.join("captcha.js"),
+        wasm_binary_path: binding_output_directory.join("captcha_bg.wasm"),
     };
     for artifact_path in [
         &wasm_component.javascript_bindings_path,

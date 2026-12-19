@@ -3,7 +3,7 @@ use std::{fs, path::Path, process::Command};
 use serde_json::json;
 
 fn run(arguments: &[&Path]) -> String {
-    let output = Command::new(env!("CARGO_BIN_EXE_whole_training"))
+    let output = Command::new(env!("CARGO_BIN_EXE_training"))
         .env("BURN_DEVICE", "flex")
         .args(arguments)
         .output()
@@ -17,8 +17,8 @@ fn run(arguments: &[&Path]) -> String {
 }
 
 #[test]
-fn trainer_resumes_the_saved_model_optimizer_and_random_stream() {
-    let root = std::env::temp_dir().join(format!("whole-training-resume-{}", std::process::id()));
+fn training_resumes_saved_model_optimizer_and_random_stream() {
+    let root = std::env::temp_dir().join(format!("captcha-training-resume-{}", std::process::id()));
     fs::create_dir(&root).expect("temporary directory is created");
     let mut settings = json!({
         "training_samples": 8,
@@ -36,7 +36,7 @@ fn trainer_resumes_the_saved_model_optimizer_and_random_stream() {
     let first_settings = root.join("first.json");
     fs::write(&first_settings, serde_json::to_vec(&settings).unwrap()).unwrap();
     let first = root.join("first");
-    run(&[Path::new("train"), &first_settings, &first]);
+    run(&[Path::new("start"), &first_settings, &first]);
     assert!(first.join("weights.bpk").is_file());
     assert!(first.join("optimizer.bpk").is_file());
     assert!(first.join("training-state.json").is_file());
@@ -59,7 +59,7 @@ fn trainer_resumes_the_saved_model_optimizer_and_random_stream() {
     let full_settings = root.join("full.json");
     fs::write(&full_settings, serde_json::to_vec(&settings).unwrap()).unwrap();
     let full = root.join("full");
-    let full_output = run(&[Path::new("train"), &full_settings, &full]);
+    let full_output = run(&[Path::new("start"), &full_settings, &full]);
 
     settings["test_seed"] = json!(20004);
     let resume_settings = root.join("resume.json");

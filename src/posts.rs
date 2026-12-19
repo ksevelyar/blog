@@ -73,15 +73,24 @@ pub fn render_to_html(post: &Post) -> String {
     markdown_options.insert(Options::ENABLE_STRIKETHROUGH);
     markdown_options.insert(Options::ENABLE_TASKLISTS);
 
-    let circle_shortcode = "{{< wasm-circle >}}";
-    let rendered_markdown_body = post.markdown_body.replace(
-        circle_shortcode,
-        "<div data-wasm-component=\"circle\"></div>",
-    );
+    let rendered_markdown_body = post
+        .markdown_body
+        .replace("{{< wasm-captcha >}}", "<div class=captcha-solver></div>");
     let markdown_parser = Parser::new_ext(&rendered_markdown_body, markdown_options);
     let mut rendered_html = String::new();
     html::push_html(&mut rendered_html, markdown_parser);
+    for heading_level in 1..=3 {
+        let heading = format!("h{heading_level}");
+        rendered_html = rendered_html.replace(
+            &format!("<{heading}>"),
+            &format!("<{heading} class=header-{heading_level}>"),
+        );
+    }
     rendered_html
+        .replace("<a ", "<a class=link ")
+        .replace("<img ", "<img class=blog__media ")
+        .replace("<svg ", "<svg class=blog__media ")
+        .replace("<video ", "<video class=blog__media ")
 }
 
 fn parse_front_matter<'document>(
@@ -159,8 +168,8 @@ fn create_slug(source_path: &Path) -> String {
     }
 }
 
-pub fn contains_wasm_components(post: &Post) -> bool {
-    post.markdown_body.contains("{{< wasm-circle >}}")
+pub fn contains_captcha(post: &Post) -> bool {
+    post.markdown_body.contains("{{< wasm-captcha >}}")
 }
 
 fn find_post_title(markdown_body: &str) -> Option<String> {

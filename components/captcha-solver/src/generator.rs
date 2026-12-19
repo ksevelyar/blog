@@ -19,12 +19,6 @@ const WAVE: [i8; WIDTH] = [
 ];
 const LETTERS: &[u8; 25] = b"abcdafahijklmnopqrstuvwxy";
 pub const SYMBOLS: &str = "abcdfhijklmnopqrstuvwxy";
-pub const SYMBOL_WIDTH: usize = 64;
-
-pub struct Symbol {
-    pub pixels: [u8; SYMBOL_WIDTH * HEIGHT],
-    pub label: u8,
-}
 
 pub struct Captcha {
     pub pixels: [u8; WIDTH * HEIGHT],
@@ -60,62 +54,6 @@ pub fn generate(random: &mut impl Read) -> io::Result<Captcha> {
     }
     draw_noise(&mut pixels, &distortion, &dot_bytes, vertical_offset);
     Ok(Captcha { pixels, answer })
-}
-
-pub fn generate_symbol(label: u8, random: &mut impl Read) -> io::Result<Symbol> {
-    let glyph_index = LETTERS
-        .iter()
-        .position(|letter| *letter == label)
-        .ok_or_else(|| io::Error::new(io::ErrorKind::InvalidInput, "unknown CAPTCHA symbol"))?;
-    let mut character_values = [0; 5];
-    let mut distortion = [0; WIDTH];
-    let mut dot_bytes = [0; 400];
-    let mut offsets = [0; 2];
-    let mut selected = [0; 1];
-    random.read_exact(&mut character_values)?;
-    random.read_exact(&mut distortion)?;
-    random.read_exact(&mut dot_bytes)?;
-    random.read_exact(&mut offsets)?;
-    random.read_exact(&mut selected)?;
-    let crop_margin = 4 + usize::from(selected[0] / 5 % 17);
-    let selected = usize::from(selected[0] % 5);
-    let vertical_offset = usize::from(offsets[0] & 0x7f);
-    let horizontal_offset = usize::from(offsets[1] & 0x3f);
-    let mut scratch = [255; WIDTH * HEIGHT];
-    let mut position = 30;
-    for value in &character_values[..selected] {
-        position = draw_letter(
-            &mut scratch,
-            GLYPHS[usize::from(*value % 25)],
-            position,
-            &distortion,
-            vertical_offset,
-            horizontal_offset,
-        );
-    }
-    let mut pixels = [255; WIDTH * HEIGHT];
-    draw_letter(
-        &mut pixels,
-        GLYPHS[glyph_index],
-        position,
-        &distortion,
-        vertical_offset,
-        horizontal_offset,
-    );
-    draw_noise(&mut pixels, &distortion, &dot_bytes, vertical_offset);
-    let left = position.saturating_sub(crop_margin);
-    let mut cropped = [255; SYMBOL_WIDTH * HEIGHT];
-    for row in 0..HEIGHT {
-        for column in 0..SYMBOL_WIDTH {
-            if left + column < WIDTH {
-                cropped[row * SYMBOL_WIDTH + column] = pixels[row * WIDTH + left + column];
-            }
-        }
-    }
-    Ok(Symbol {
-        pixels: cropped,
-        label,
-    })
 }
 
 fn draw_noise(

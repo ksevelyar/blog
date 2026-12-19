@@ -1069,6 +1069,18 @@ dependencies = [
 ]
 
 [[package]]
+name = "captcha-solver"
+version = "0.1.0"
+dependencies = [
+ "burn",
+ "rand 0.9.5",
+ "rand_chacha 0.9.0",
+ "serde",
+ "serde_json",
+ "wasm-bindgen",
+]
+
+[[package]]
 name = "cc"
 version = "1.15.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
@@ -1166,14 +1178,6 @@ checksum = "773f3b9af64447d2ce9850330c473515014aa235e6a783b02db81ff39e4a3dad"
 dependencies = [
  "crypto-common",
  "inout",
-]
-
-[[package]]
-name = "circle-component"
-version = "0.1.0"
-dependencies = [
- "wasm-bindgen",
- "web-sys",
 ]
 
 [[package]]
@@ -6355,17 +6359,6 @@ name = "version_check"
 version = "0.9.5"
 source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "0b928f33d975fc6ad9f86c8f283853ad26bdd5b10b7f1542aa2fa15e2289105a"
-
-[[package]]
-name = "visual-captcha-solver"
-version = "0.1.0"
-dependencies = [
- "burn",
- "rand 0.9.5",
- "rand_chacha 0.9.0",
- "serde",
- "serde_json",
-]
 
 [[package]]
 name = "void"
