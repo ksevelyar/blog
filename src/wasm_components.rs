@@ -13,8 +13,7 @@ pub fn build_circle_component() -> Result<WasmComponent> {
     let project_directory = PathBuf::from(env!("CARGO_MANIFEST_DIR"));
     let component_manifest_path = project_directory.join("components/circle/Cargo.toml");
     let target_directory = std::env::var_os("CARGO_TARGET_DIR")
-        .map(PathBuf::from)
-        .unwrap_or_else(|| project_directory.join("target"));
+        .map_or_else(|| project_directory.join("target"), PathBuf::from);
     let component_wasm_path =
         target_directory.join("wasm32-unknown-unknown/release/circle_component.wasm");
     let binding_output_directory = target_directory.join("generated/wasm/circle");

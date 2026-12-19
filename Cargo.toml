@@ -4,8 +4,15 @@ version = "0.1.0"
 edition = "2024"
 
 [workspace]
-members = ["components/circle"]
+members = ["components/circle", "components/visual-captcha-solver"]
 resolver = "3"
+
+[patch.crates-io]
+tracel-llvm-bundler = { git = "https://github.com/tracel-ai/tracel-llvm", rev = "6071e49d1582f9eb1d05d3c56dfcd41d419639b0" }
+
+[lints.clippy]
+pedantic = { level = "warn", priority = -1 }
+missing_errors_doc = "allow"
 
 [dependencies]
 jiff = { version = "0.2", default-features = false, features = ["std"] }

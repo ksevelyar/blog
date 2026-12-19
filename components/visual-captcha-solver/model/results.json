@@ -1,0 +1,4322 @@
+[
+  {
+    "epoch": 1,
+    "loss": 1.9998403931700666,
+    "validation": [
+      {
+        "symbol": "a",
+        "correct": 301,
+        "samples": 500,
+        "accuracy": 60.2
+      },
+      {
+        "symbol": "b",
+        "correct": 432,
+        "samples": 500,
+        "accuracy": 86.4
+      },
+      {
+        "symbol": "c",
+        "correct": 300,
+        "samples": 500,
+        "accuracy": 60.0
+      },
+      {
+        "symbol": "d",
+        "correct": 381,
+        "samples": 500,
+        "accuracy": 76.2
+      },
+      {
+        "symbol": "f",
+        "correct": 450,
+        "samples": 500,
+        "accuracy": 90.0
+      },
+      {
+        "symbol": "h",
+        "correct": 253,
+        "samples": 500,
+        "accuracy": 50.6
+      },
+      {
+        "symbol": "i",
+        "correct": 431,
+        "samples": 500,
+        "accuracy": 86.2
+      },
+      {
+        "symbol": "j",
+        "correct": 375,
+        "samples": 500,
+        "accuracy": 75.0
+      },
+      {
+        "symbol": "k",
+        "correct": 368,
+        "samples": 500,
+        "accuracy": 73.6
+      },
+      {
+        "symbol": "l",
+        "correct": 349,
+        "samples": 500,
+        "accuracy": 69.8
+      },
+      {
+        "symbol": "m",
+        "correct": 481,
+        "samples": 500,
+        "accuracy": 96.2
+      },
+      {
+        "symbol": "n",
+        "correct": 158,
+        "samples": 500,
+        "accuracy": 31.6
+      },
+      {
+        "symbol": "o",
+        "correct": 295,
+        "samples": 500,
+        "accuracy": 59.0
+      },
+      {
+        "symbol": "p",
+        "correct": 378,
+        "samples": 500,
+        "accuracy": 75.6
+      },
+      {
+        "symbol": "q",
+        "correct": 380,
+        "samples": 500,
+        "accuracy": 76.0
+      },
+      {
+        "symbol": "r",
+        "correct": 207,
+        "samples": 500,
+        "accuracy": 41.4
+      },
+      {
+        "symbol": "s",
+        "correct": 244,
+        "samples": 500,
+        "accuracy": 48.8
+      },
+      {
+        "symbol": "t",
+        "correct": 279,
+        "samples": 500,
+        "accuracy": 55.8
+      },
+      {
+        "symbol": "u",
+        "correct": 228,
+        "samples": 500,
+        "accuracy": 45.6
+      },
+      {
+        "symbol": "v",
+        "correct": 301,
+        "samples": 500,
+        "accuracy": 60.2
+      },
+      {
+        "symbol": "w",
+        "correct": 385,
+        "samples": 500,
+        "accuracy": 77.0
+      },
+      {
+        "symbol": "x",
+        "correct": 195,
+        "samples": 500,
+        "accuracy": 39.0
+      },
+      {
+        "symbol": "y",
+        "correct": 355,
+        "samples": 500,
+        "accuracy": 71.0
+      }
+    ]
+  },
+  {
+    "epoch": 2,
+    "loss": 0.8912179028676904,
+    "validation": [
+      {
+        "symbol": "a",
+        "correct": 359,
+        "samples": 500,
+        "accuracy": 71.8
+      },
+      {
+        "symbol": "b",
+        "correct": 419,
+        "samples": 500,
+        "accuracy": 83.8
+      },
+      {
+        "symbol": "c",
+        "correct": 401,
+        "samples": 500,
+        "accuracy": 80.2
+      },
+      {
+        "symbol": "d",
+        "correct": 482,
+        "samples": 500,
+        "accuracy": 96.4
+      },
+      {
+        "symbol": "f",
+        "correct": 437,
+        "samples": 500,
+        "accuracy": 87.4
+      },
+      {
+        "symbol": "h",
+        "correct": 417,
+        "samples": 500,
+        "accuracy": 83.4
+      },
+      {
+        "symbol": "i",
+        "correct": 429,
+        "samples": 500,
+        "accuracy": 85.8
+      },
+      {
+        "symbol": "j",
+        "correct": 438,
+        "samples": 500,
+        "accuracy": 87.6
+      },
+      {
+        "symbol": "k",
+        "correct": 387,
+        "samples": 500,
+        "accuracy": 77.4
+      },
+      {
+        "symbol": "l",
+        "correct": 427,
+        "samples": 500,
+        "accuracy": 85.4
+      },
+      {
+        "symbol": "m",
+        "correct": 498,
+        "samples": 500,
+        "accuracy": 99.6
+      },
+      {
+        "symbol": "n",
+        "correct": 227,
+        "samples": 500,
+        "accuracy": 45.4
+      },
+      {
+        "symbol": "o",
+        "correct": 388,
+        "samples": 500,
+        "accuracy": 77.6
+      },
+      {
+        "symbol": "p",
+        "correct": 397,
+        "samples": 500,
+        "accuracy": 79.4
+      },
+      {
+        "symbol": "q",
+        "correct": 445,
+        "samples": 500,
+        "accuracy": 89.0
+      },
+      {
+        "symbol": "r",
+        "correct": 258,
+        "samples": 500,
+        "accuracy": 51.6
+      },
+      {
+        "symbol": "s",
+        "correct": 281,
+        "samples": 500,
+        "accuracy": 56.2
+      },
+      {
+        "symbol": "t",
+        "correct": 381,
+        "samples": 500,
+        "accuracy": 76.2
+      },
+      {
+        "symbol": "u",
+        "correct": 295,
+        "samples": 500,
+        "accuracy": 59.0
+      },
+      {
+        "symbol": "v",
+        "correct": 327,
+        "samples": 500,
+        "accuracy": 65.4
+      },
+      {
+        "symbol": "w",
+        "correct": 380,
+        "samples": 500,
+        "accuracy": 76.0
+      },
+      {
+        "symbol": "x",
+        "correct": 350,
+        "samples": 500,
+        "accuracy": 70.0
+      },
+      {
+        "symbol": "y",
+        "correct": 399,
+        "samples": 500,
+        "accuracy": 79.8
+      }
+    ]
+  },
+  {
+    "epoch": 3,
+    "loss": 0.6598600085714589,
+    "validation": [
+      {
+        "symbol": "a",
+        "correct": 389,
+        "samples": 500,
+        "accuracy": 77.8
+      },
+      {
+        "symbol": "b",
+        "correct": 476,
+        "samples": 500,
+        "accuracy": 95.2
+      },
+      {
+        "symbol": "c",
+        "correct": 431,
+        "samples": 500,
+        "accuracy": 86.2
+      },
+      {
+        "symbol": "d",
+        "correct": 489,
+        "samples": 500,
+        "accuracy": 97.8
+      },
+      {
+        "symbol": "f",
+        "correct": 451,
+        "samples": 500,
+        "accuracy": 90.2
+      },
+      {
+        "symbol": "h",
+        "correct": 362,
+        "samples": 500,
+        "accuracy": 72.4
+      },
+      {
+        "symbol": "i",
+        "correct": 476,
+        "samples": 500,
+        "accuracy": 95.2
+      },
+      {
+        "symbol": "j",
+        "correct": 380,
+        "samples": 500,
+        "accuracy": 76.0
+      },
+      {
+        "symbol": "k",
+        "correct": 408,
+        "samples": 500,
+        "accuracy": 81.6
+      },
+      {
+        "symbol": "l",
+        "correct": 452,
+        "samples": 500,
+        "accuracy": 90.4
+      },
+      {
+        "symbol": "m",
+        "correct": 499,
+        "samples": 500,
+        "accuracy": 99.8
+      },
+      {
+        "symbol": "n",
+        "correct": 251,
+        "samples": 500,
+        "accuracy": 50.2
+      },
+      {
+        "symbol": "o",
+        "correct": 424,
+        "samples": 500,
+        "accuracy": 84.8
+      },
+      {
+        "symbol": "p",
+        "correct": 431,
+        "samples": 500,
+        "accuracy": 86.2
+      },
+      {
+        "symbol": "q",
+        "correct": 449,
+        "samples": 500,
+        "accuracy": 89.8
+      },
+      {
+        "symbol": "r",
+        "correct": 385,
+        "samples": 500,
+        "accuracy": 77.0
+      },
+      {
+        "symbol": "s",
+        "correct": 324,
+        "samples": 500,
+        "accuracy": 64.8
+      },
+      {
+        "symbol": "t",
+        "correct": 411,
+        "samples": 500,
+        "accuracy": 82.2
+      },
+      {
+        "symbol": "u",
+        "correct": 357,
+        "samples": 500,
+        "accuracy": 71.4
+      },
+      {
+        "symbol": "v",
+        "correct": 410,
+        "samples": 500,
+        "accuracy": 82.0
+      },
+      {
+        "symbol": "w",
+        "correct": 416,
+        "samples": 500,
+        "accuracy": 83.2
+      },
+      {
+        "symbol": "x",
+        "correct": 366,
+        "samples": 500,
+        "accuracy": 73.2
+      },
+      {
+        "symbol": "y",
+        "correct": 403,
+        "samples": 500,
+        "accuracy": 80.6
+      }
+    ]
+  },
+  {
+    "epoch": 4,
+    "loss": 0.4907710936276809,
+    "validation": [
+      {
+        "symbol": "a",
+        "correct": 413,
+        "samples": 500,
+        "accuracy": 82.6
+      },
+      {
+        "symbol": "b",
+        "correct": 474,
+        "samples": 500,
+        "accuracy": 94.8
+      },
+      {
+        "symbol": "c",
+        "correct": 463,
+        "samples": 500,
+        "accuracy": 92.6
+      },
+      {
+        "symbol": "d",
+        "correct": 494,
+        "samples": 500,
+        "accuracy": 98.8
+      },
+      {
+        "symbol": "f",
+        "correct": 466,
+        "samples": 500,
+        "accuracy": 93.2
+      },
+      {
+        "symbol": "h",
+        "correct": 385,
+        "samples": 500,
+        "accuracy": 77.0
+      },
+      {
+        "symbol": "i",
+        "correct": 465,
+        "samples": 500,
+        "accuracy": 93.0
+      },
+      {
+        "symbol": "j",
+        "correct": 447,
+        "samples": 500,
+        "accuracy": 89.4
+      },
+      {
+        "symbol": "k",
+        "correct": 477,
+        "samples": 500,
+        "accuracy": 95.4
+      },
+      {
+        "symbol": "l",
+        "correct": 482,
+        "samples": 500,
+        "accuracy": 96.4
+      },
+      {
+        "symbol": "m",
+        "correct": 500,
+        "samples": 500,
+        "accuracy": 100.0
+      },
+      {
+        "symbol": "n",
+        "correct": 300,
+        "samples": 500,
+        "accuracy": 60.0
+      },
+      {
+        "symbol": "o",
+        "correct": 453,
+        "samples": 500,
+        "accuracy": 90.6
+      },
+      {
+        "symbol": "p",
+        "correct": 465,
+        "samples": 500,
+        "accuracy": 93.0
+      },
+      {
+        "symbol": "q",
+        "correct": 418,
+        "samples": 500,
+        "accuracy": 83.6
+      },
+      {
+        "symbol": "r",
+        "correct": 402,
+        "samples": 500,
+        "accuracy": 80.4
+      },
+      {
+        "symbol": "s",
+        "correct": 391,
+        "samples": 500,
+        "accuracy": 78.2
+      },
+      {
+        "symbol": "t",
+        "correct": 434,
+        "samples": 500,
+        "accuracy": 86.8
+      },
+      {
+        "symbol": "u",
+        "correct": 340,
+        "samples": 500,
+        "accuracy": 68.0
+      },
+      {
+        "symbol": "v",
+        "correct": 422,
+        "samples": 500,
+        "accuracy": 84.4
+      },
+      {
+        "symbol": "w",
+        "correct": 484,
+        "samples": 500,
+        "accuracy": 96.8
+      },
+      {
+        "symbol": "x",
+        "correct": 465,
+        "samples": 500,
+        "accuracy": 93.0
+      },
+      {
+        "symbol": "y",
+        "correct": 424,
+        "samples": 500,
+        "accuracy": 84.8
+      }
+    ]
+  },
+  {
+    "epoch": 5,
+    "loss": 0.36161913644749183,
+    "validation": [
+      {
+        "symbol": "a",
+        "correct": 436,
+        "samples": 500,
+        "accuracy": 87.2
+      },
+      {
+        "symbol": "b",
+        "correct": 442,
+        "samples": 500,
+        "accuracy": 88.4
+      },
+      {
+        "symbol": "c",
+        "correct": 443,
+        "samples": 500,
+        "accuracy": 88.6
+      },
+      {
+        "symbol": "d",
+        "correct": 497,
+        "samples": 500,
+        "accuracy": 99.4
+      },
+      {
+        "symbol": "f",
+        "correct": 481,
+        "samples": 500,
+        "accuracy": 96.2
+      },
+      {
+        "symbol": "h",
+        "correct": 485,
+        "samples": 500,
+        "accuracy": 97.0
+      },
+      {
+        "symbol": "i",
+        "correct": 408,
+        "samples": 500,
+        "accuracy": 81.6
+      },
+      {
+        "symbol": "j",
+        "correct": 486,
+        "samples": 500,
+        "accuracy": 97.2
+      },
+      {
+        "symbol": "k",
+        "correct": 457,
+        "samples": 500,
+        "accuracy": 91.4
+      },
+      {
+        "symbol": "l",
+        "correct": 459,
+        "samples": 500,
+        "accuracy": 91.8
+      },
+      {
+        "symbol": "m",
+        "correct": 499,
+        "samples": 500,
+        "accuracy": 99.8
+      },
+      {
+        "symbol": "n",
+        "correct": 334,
+        "samples": 500,
+        "accuracy": 66.8
+      },
+      {
+        "symbol": "o",
+        "correct": 473,
+        "samples": 500,
+        "accuracy": 94.6
+      },
+      {
+        "symbol": "p",
+        "correct": 469,
+        "samples": 500,
+        "accuracy": 93.8
+      },
+      {
+        "symbol": "q",
+        "correct": 452,
+        "samples": 500,
+        "accuracy": 90.4
+      },
+      {
+        "symbol": "r",
+        "correct": 461,
+        "samples": 500,
+        "accuracy": 92.2
+      },
+      {
+        "symbol": "s",
+        "correct": 422,
+        "samples": 500,
+        "accuracy": 84.4
+      },
+      {
+        "symbol": "t",
+        "correct": 480,
+        "samples": 500,
+        "accuracy": 96.0
+      },
+      {
+        "symbol": "u",
+        "correct": 353,
+        "samples": 500,
+        "accuracy": 70.6
+      },
+      {
+        "symbol": "v",
+        "correct": 421,
+        "samples": 500,
+        "accuracy": 84.2
+      },
+      {
+        "symbol": "w",
+        "correct": 477,
+        "samples": 500,
+        "accuracy": 95.4
+      },
+      {
+        "symbol": "x",
+        "correct": 471,
+        "samples": 500,
+        "accuracy": 94.2
+      },
+      {
+        "symbol": "y",
+        "correct": 455,
+        "samples": 500,
+        "accuracy": 91.0
+      }
+    ]
+  },
+  {
+    "epoch": 6,
+    "loss": 0.2754181104017341,
+    "validation": [
+      {
+        "symbol": "a",
+        "correct": 447,
+        "samples": 500,
+        "accuracy": 89.4
+      },
+      {
+        "symbol": "b",
+        "correct": 491,
+        "samples": 500,
+        "accuracy": 98.2
+      },
+      {
+        "symbol": "c",
+        "correct": 469,
+        "samples": 500,
+        "accuracy": 93.8
+      },
+      {
+        "symbol": "d",
+        "correct": 498,
+        "samples": 500,
+        "accuracy": 99.6
+      },
+      {
+        "symbol": "f",
+        "correct": 497,
+        "samples": 500,
+        "accuracy": 99.4
+      },
+      {
+        "symbol": "h",
+        "correct": 372,
+        "samples": 500,
+        "accuracy": 74.4
+      },
+      {
+        "symbol": "i",
+        "correct": 482,
+        "samples": 500,
+        "accuracy": 96.4
+      },
+      {
+        "symbol": "j",
+        "correct": 442,
+        "samples": 500,
+        "accuracy": 88.4
+      },
+      {
+        "symbol": "k",
+        "correct": 486,
+        "samples": 500,
+        "accuracy": 97.2
+      },
+      {
+        "symbol": "l",
+        "correct": 487,
+        "samples": 500,
+        "accuracy": 97.4
+      },
+      {
+        "symbol": "m",
+        "correct": 500,
+        "samples": 500,
+        "accuracy": 100.0
+      },
+      {
+        "symbol": "n",
+        "correct": 330,
+        "samples": 500,
+        "accuracy": 66.0
+      },
+      {
+        "symbol": "o",
+        "correct": 473,
+        "samples": 500,
+        "accuracy": 94.6
+      },
+      {
+        "symbol": "p",
+        "correct": 471,
+        "samples": 500,
+        "accuracy": 94.2
+      },
+      {
+        "symbol": "q",
+        "correct": 487,
+        "samples": 500,
+        "accuracy": 97.4
+      },
+      {
+        "symbol": "r",
+        "correct": 465,
+        "samples": 500,
+        "accuracy": 93.0
+      },
+      {
+        "symbol": "s",
+        "correct": 452,
+        "samples": 500,
+        "accuracy": 90.4
+      },
+      {
+        "symbol": "t",
+        "correct": 468,
+        "samples": 500,
+        "accuracy": 93.6
+      },
+      {
+        "symbol": "u",
+        "correct": 427,
+        "samples": 500,
+        "accuracy": 85.4
+      },
+      {
+        "symbol": "v",
+        "correct": 476,
+        "samples": 500,
+        "accuracy": 95.2
+      },
+      {
+        "symbol": "w",
+        "correct": 477,
+        "samples": 500,
+        "accuracy": 95.4
+      },
+      {
+        "symbol": "x",
+        "correct": 455,
+        "samples": 500,
+        "accuracy": 91.0
+      },
+      {
+        "symbol": "y",
+        "correct": 417,
+        "samples": 500,
+        "accuracy": 83.4
+      }
+    ]
+  },
+  {
+    "epoch": 7,
+    "loss": 0.23631105375808217,
+    "validation": [
+      {
+        "symbol": "a",
+        "correct": 466,
+        "samples": 500,
+        "accuracy": 93.2
+      },
+      {
+        "symbol": "b",
+        "correct": 488,
+        "samples": 500,
+        "accuracy": 97.6
+      },
+      {
+        "symbol": "c",
+        "correct": 473,
+        "samples": 500,
+        "accuracy": 94.6
+      },
+      {
+        "symbol": "d",
+        "correct": 499,
+        "samples": 500,
+        "accuracy": 99.8
+      },
+      {
+        "symbol": "f",
+        "correct": 496,
+        "samples": 500,
+        "accuracy": 99.2
+      },
+      {
+        "symbol": "h",
+        "correct": 443,
+        "samples": 500,
+        "accuracy": 88.6
+      },
+      {
+        "symbol": "i",
+        "correct": 489,
+        "samples": 500,
+        "accuracy": 97.8
+      },
+      {
+        "symbol": "j",
+        "correct": 443,
+        "samples": 500,
+        "accuracy": 88.6
+      },
+      {
+        "symbol": "k",
+        "correct": 465,
+        "samples": 500,
+        "accuracy": 93.0
+      },
+      {
+        "symbol": "l",
+        "correct": 489,
+        "samples": 500,
+        "accuracy": 97.8
+      },
+      {
+        "symbol": "m",
+        "correct": 499,
+        "samples": 500,
+        "accuracy": 99.8
+      },
+      {
+        "symbol": "n",
+        "correct": 418,
+        "samples": 500,
+        "accuracy": 83.6
+      },
+      {
+        "symbol": "o",
+        "correct": 475,
+        "samples": 500,
+        "accuracy": 95.0
+      },
+      {
+        "symbol": "p",
+        "correct": 488,
+        "samples": 500,
+        "accuracy": 97.6
+      },
+      {
+        "symbol": "q",
+        "correct": 479,
+        "samples": 500,
+        "accuracy": 95.8
+      },
+      {
+        "symbol": "r",
+        "correct": 453,
+        "samples": 500,
+        "accuracy": 90.6
+      },
+      {
+        "symbol": "s",
+        "correct": 463,
+        "samples": 500,
+        "accuracy": 92.6
+      },
+      {
+        "symbol": "t",
+        "correct": 495,
+        "samples": 500,
+        "accuracy": 99.0
+      },
+      {
+        "symbol": "u",
+        "correct": 379,
+        "samples": 500,
+        "accuracy": 75.8
+      },
+      {
+        "symbol": "v",
+        "correct": 442,
+        "samples": 500,
+        "accuracy": 88.4
+      },
+      {
+        "symbol": "w",
+        "correct": 489,
+        "samples": 500,
+        "accuracy": 97.8
+      },
+      {
+        "symbol": "x",
+        "correct": 466,
+        "samples": 500,
+        "accuracy": 93.2
+      },
+      {
+        "symbol": "y",
+        "correct": 464,
+        "samples": 500,
+        "accuracy": 92.8
+      }
+    ]
+  },
+  {
+    "epoch": 8,
+    "loss": 0.19217720900411192,
+    "validation": [
+      {
+        "symbol": "a",
+        "correct": 477,
+        "samples": 500,
+        "accuracy": 95.4
+      },
+      {
+        "symbol": "b",
+        "correct": 487,
+        "samples": 500,
+        "accuracy": 97.4
+      },
+      {
+        "symbol": "c",
+        "correct": 474,
+        "samples": 500,
+        "accuracy": 94.8
+      },
+      {
+        "symbol": "d",
+        "correct": 498,
+        "samples": 500,
+        "accuracy": 99.6
+      },
+      {
+        "symbol": "f",
+        "correct": 486,
+        "samples": 500,
+        "accuracy": 97.2
+      },
+      {
+        "symbol": "h",
+        "correct": 431,
+        "samples": 500,
+        "accuracy": 86.2
+      },
+      {
+        "symbol": "i",
+        "correct": 490,
+        "samples": 500,
+        "accuracy": 98.0
+      },
+      {
+        "symbol": "j",
+        "correct": 452,
+        "samples": 500,
+        "accuracy": 90.4
+      },
+      {
+        "symbol": "k",
+        "correct": 492,
+        "samples": 500,
+        "accuracy": 98.4
+      },
+      {
+        "symbol": "l",
+        "correct": 493,
+        "samples": 500,
+        "accuracy": 98.6
+      },
+      {
+        "symbol": "m",
+        "correct": 500,
+        "samples": 500,
+        "accuracy": 100.0
+      },
+      {
+        "symbol": "n",
+        "correct": 410,
+        "samples": 500,
+        "accuracy": 82.0
+      },
+      {
+        "symbol": "o",
+        "correct": 477,
+        "samples": 500,
+        "accuracy": 95.4
+      },
+      {
+        "symbol": "p",
+        "correct": 495,
+        "samples": 500,
+        "accuracy": 99.0
+      },
+      {
+        "symbol": "q",
+        "correct": 461,
+        "samples": 500,
+        "accuracy": 92.2
+      },
+      {
+        "symbol": "r",
+        "correct": 487,
+        "samples": 500,
+        "accuracy": 97.4
+      },
+      {
+        "symbol": "s",
+        "correct": 467,
+        "samples": 500,
+        "accuracy": 93.4
+      },
+      {
+        "symbol": "t",
+        "correct": 493,
+        "samples": 500,
+        "accuracy": 98.6
+      },
+      {
+        "symbol": "u",
+        "correct": 412,
+        "samples": 500,
+        "accuracy": 82.4
+      },
+      {
+        "symbol": "v",
+        "correct": 368,
+        "samples": 500,
+        "accuracy": 73.6
+      },
+      {
+        "symbol": "w",
+        "correct": 494,
+        "samples": 500,
+        "accuracy": 98.8
+      },
+      {
+        "symbol": "x",
+        "correct": 481,
+        "samples": 500,
+        "accuracy": 96.2
+      },
+      {
+        "symbol": "y",
+        "correct": 493,
+        "samples": 500,
+        "accuracy": 98.6
+      }
+    ]
+  },
+  {
+    "epoch": 9,
+    "loss": 0.1626670127770175,
+    "validation": [
+      {
+        "symbol": "a",
+        "correct": 460,
+        "samples": 500,
+        "accuracy": 92.0
+      },
+      {
+        "symbol": "b",
+        "correct": 483,
+        "samples": 500,
+        "accuracy": 96.6
+      },
+      {
+        "symbol": "c",
+        "correct": 470,
+        "samples": 500,
+        "accuracy": 94.0
+      },
+      {
+        "symbol": "d",
+        "correct": 497,
+        "samples": 500,
+        "accuracy": 99.4
+      },
+      {
+        "symbol": "f",
+        "correct": 490,
+        "samples": 500,
+        "accuracy": 98.0
+      },
+      {
+        "symbol": "h",
+        "correct": 482,
+        "samples": 500,
+        "accuracy": 96.4
+      },
+      {
+        "symbol": "i",
+        "correct": 480,
+        "samples": 500,
+        "accuracy": 96.0
+      },
+      {
+        "symbol": "j",
+        "correct": 472,
+        "samples": 500,
+        "accuracy": 94.4
+      },
+      {
+        "symbol": "k",
+        "correct": 489,
+        "samples": 500,
+        "accuracy": 97.8
+      },
+      {
+        "symbol": "l",
+        "correct": 499,
+        "samples": 500,
+        "accuracy": 99.8
+      },
+      {
+        "symbol": "m",
+        "correct": 498,
+        "samples": 500,
+        "accuracy": 99.6
+      },
+      {
+        "symbol": "n",
+        "correct": 347,
+        "samples": 500,
+        "accuracy": 69.4
+      },
+      {
+        "symbol": "o",
+        "correct": 474,
+        "samples": 500,
+        "accuracy": 94.8
+      },
+      {
+        "symbol": "p",
+        "correct": 489,
+        "samples": 500,
+        "accuracy": 97.8
+      },
+      {
+        "symbol": "q",
+        "correct": 488,
+        "samples": 500,
+        "accuracy": 97.6
+      },
+      {
+        "symbol": "r",
+        "correct": 495,
+        "samples": 500,
+        "accuracy": 99.0
+      },
+      {
+        "symbol": "s",
+        "correct": 457,
+        "samples": 500,
+        "accuracy": 91.4
+      },
+      {
+        "symbol": "t",
+        "correct": 480,
+        "samples": 500,
+        "accuracy": 96.0
+      },
+      {
+        "symbol": "u",
+        "correct": 459,
+        "samples": 500,
+        "accuracy": 91.8
+      },
+      {
+        "symbol": "v",
+        "correct": 472,
+        "samples": 500,
+        "accuracy": 94.4
+      },
+      {
+        "symbol": "w",
+        "correct": 496,
+        "samples": 500,
+        "accuracy": 99.2
+      },
+      {
+        "symbol": "x",
+        "correct": 478,
+        "samples": 500,
+        "accuracy": 95.6
+      },
+      {
+        "symbol": "y",
+        "correct": 481,
+        "samples": 500,
+        "accuracy": 96.2
+      }
+    ]
+  },
+  {
+    "epoch": 10,
+    "loss": 0.13756698809499326,
+    "validation": [
+      {
+        "symbol": "a",
+        "correct": 476,
+        "samples": 500,
+        "accuracy": 95.2
+      },
+      {
+        "symbol": "b",
+        "correct": 479,
+        "samples": 500,
+        "accuracy": 95.8
+      },
+      {
+        "symbol": "c",
+        "correct": 487,
+        "samples": 500,
+        "accuracy": 97.4
+      },
+      {
+        "symbol": "d",
+        "correct": 499,
+        "samples": 500,
+        "accuracy": 99.8
+      },
+      {
+        "symbol": "f",
+        "correct": 494,
+        "samples": 500,
+        "accuracy": 98.8
+      },
+      {
+        "symbol": "h",
+        "correct": 477,
+        "samples": 500,
+        "accuracy": 95.4
+      },
+      {
+        "symbol": "i",
+        "correct": 456,
+        "samples": 500,
+        "accuracy": 91.2
+      },
+      {
+        "symbol": "j",
+        "correct": 497,
+        "samples": 500,
+        "accuracy": 99.4
+      },
+      {
+        "symbol": "k",
+        "correct": 499,
+        "samples": 500,
+        "accuracy": 99.8
+      },
+      {
+        "symbol": "l",
+        "correct": 495,
+        "samples": 500,
+        "accuracy": 99.0
+      },
+      {
+        "symbol": "m",
+        "correct": 500,
+        "samples": 500,
+        "accuracy": 100.0
+      },
+      {
+        "symbol": "n",
+        "correct": 433,
+        "samples": 500,
+        "accuracy": 86.6
+      },
+      {
+        "symbol": "o",
+        "correct": 478,
+        "samples": 500,
+        "accuracy": 95.6
+      },
+      {
+        "symbol": "p",
+        "correct": 487,
+        "samples": 500,
+        "accuracy": 97.4
+      },
+      {
+        "symbol": "q",
+        "correct": 480,
+        "samples": 500,
+        "accuracy": 96.0
+      },
+      {
+        "symbol": "r",
+        "correct": 490,
+        "samples": 500,
+        "accuracy": 98.0
+      },
+      {
+        "symbol": "s",
+        "correct": 484,
+        "samples": 500,
+        "accuracy": 96.8
+      },
+      {
+        "symbol": "t",
+        "correct": 479,
+        "samples": 500,
+        "accuracy": 95.8
+      },
+      {
+        "symbol": "u",
+        "correct": 474,
+        "samples": 500,
+        "accuracy": 94.8
+      },
+      {
+        "symbol": "v",
+        "correct": 479,
+        "samples": 500,
+        "accuracy": 95.8
+      },
+      {
+        "symbol": "w",
+        "correct": 493,
+        "samples": 500,
+        "accuracy": 98.6
+      },
+      {
+        "symbol": "x",
+        "correct": 489,
+        "samples": 500,
+        "accuracy": 97.8
+      },
+      {
+        "symbol": "y",
+        "correct": 473,
+        "samples": 500,
+        "accuracy": 94.6
+      }
+    ]
+  },
+  {
+    "epoch": 11,
+    "loss": 0.12168072886052339,
+    "validation": [
+      {
+        "symbol": "a",
+        "correct": 488,
+        "samples": 500,
+        "accuracy": 97.6
+      },
+      {
+        "symbol": "b",
+        "correct": 476,
+        "samples": 500,
+        "accuracy": 95.2
+      },
+      {
+        "symbol": "c",
+        "correct": 499,
+        "samples": 500,
+        "accuracy": 99.8
+      },
+      {
+        "symbol": "d",
+        "correct": 499,
+        "samples": 500,
+        "accuracy": 99.8
+      },
+      {
+        "symbol": "f",
+        "correct": 495,
+        "samples": 500,
+        "accuracy": 99.0
+      },
+      {
+        "symbol": "h",
+        "correct": 482,
+        "samples": 500,
+        "accuracy": 96.4
+      },
+      {
+        "symbol": "i",
+        "correct": 452,
+        "samples": 500,
+        "accuracy": 90.4
+      },
+      {
+        "symbol": "j",
+        "correct": 487,
+        "samples": 500,
+        "accuracy": 97.4
+      },
+      {
+        "symbol": "k",
+        "correct": 497,
+        "samples": 500,
+        "accuracy": 99.4
+      },
+      {
+        "symbol": "l",
+        "correct": 497,
+        "samples": 500,
+        "accuracy": 99.4
+      },
+      {
+        "symbol": "m",
+        "correct": 500,
+        "samples": 500,
+        "accuracy": 100.0
+      },
+      {
+        "symbol": "n",
+        "correct": 459,
+        "samples": 500,
+        "accuracy": 91.8
+      },
+      {
+        "symbol": "o",
+        "correct": 458,
+        "samples": 500,
+        "accuracy": 91.6
+      },
+      {
+        "symbol": "p",
+        "correct": 493,
+        "samples": 500,
+        "accuracy": 98.6
+      },
+      {
+        "symbol": "q",
+        "correct": 474,
+        "samples": 500,
+        "accuracy": 94.8
+      },
+      {
+        "symbol": "r",
+        "correct": 485,
+        "samples": 500,
+        "accuracy": 97.0
+      },
+      {
+        "symbol": "s",
+        "correct": 461,
+        "samples": 500,
+        "accuracy": 92.2
+      },
+      {
+        "symbol": "t",
+        "correct": 490,
+        "samples": 500,
+        "accuracy": 98.0
+      },
+      {
+        "symbol": "u",
+        "correct": 450,
+        "samples": 500,
+        "accuracy": 90.0
+      },
+      {
+        "symbol": "v",
+        "correct": 422,
+        "samples": 500,
+        "accuracy": 84.4
+      },
+      {
+        "symbol": "w",
+        "correct": 497,
+        "samples": 500,
+        "accuracy": 99.4
+      },
+      {
+        "symbol": "x",
+        "correct": 478,
+        "samples": 500,
+        "accuracy": 95.6
+      },
+      {
+        "symbol": "y",
+        "correct": 494,
+        "samples": 500,
+        "accuracy": 98.8
+      }
+    ]
+  },
+  {
+    "epoch": 12,
+    "loss": 0.10979508309260659,
+    "validation": [
+      {
+        "symbol": "a",
+        "correct": 486,
+        "samples": 500,
+        "accuracy": 97.2
+      },
+      {
+        "symbol": "b",
+        "correct": 479,
+        "samples": 500,
+        "accuracy": 95.8
+      },
+      {
+        "symbol": "c",
+        "correct": 496,
+        "samples": 500,
+        "accuracy": 99.2
+      },
+      {
+        "symbol": "d",
+        "correct": 497,
+        "samples": 500,
+        "accuracy": 99.4
+      },
+      {
+        "symbol": "f",
+        "correct": 489,
+        "samples": 500,
+        "accuracy": 97.8
+      },
+      {
+        "symbol": "h",
+        "correct": 485,
+        "samples": 500,
+        "accuracy": 97.0
+      },
+      {
+        "symbol": "i",
+        "correct": 477,
+        "samples": 500,
+        "accuracy": 95.4
+      },
+      {
+        "symbol": "j",
+        "correct": 494,
+        "samples": 500,
+        "accuracy": 98.8
+      },
+      {
+        "symbol": "k",
+        "correct": 482,
+        "samples": 500,
+        "accuracy": 96.4
+      },
+      {
+        "symbol": "l",
+        "correct": 499,
+        "samples": 500,
+        "accuracy": 99.8
+      },
+      {
+        "symbol": "m",
+        "correct": 500,
+        "samples": 500,
+        "accuracy": 100.0
+      },
+      {
+        "symbol": "n",
+        "correct": 470,
+        "samples": 500,
+        "accuracy": 94.0
+      },
+      {
+        "symbol": "o",
+        "correct": 492,
+        "samples": 500,
+        "accuracy": 98.4
+      },
+      {
+        "symbol": "p",
+        "correct": 491,
+        "samples": 500,
+        "accuracy": 98.2
+      },
+      {
+        "symbol": "q",
+        "correct": 486,
+        "samples": 500,
+        "accuracy": 97.2
+      },
+      {
+        "symbol": "r",
+        "correct": 489,
+        "samples": 500,
+        "accuracy": 97.8
+      },
+      {
+        "symbol": "s",
+        "correct": 487,
+        "samples": 500,
+        "accuracy": 97.4
+      },
+      {
+        "symbol": "t",
+        "correct": 498,
+        "samples": 500,
+        "accuracy": 99.6
+      },
+      {
+        "symbol": "u",
+        "correct": 465,
+        "samples": 500,
+        "accuracy": 93.0
+      },
+      {
+        "symbol": "v",
+        "correct": 475,
+        "samples": 500,
+        "accuracy": 95.0
+      },
+      {
+        "symbol": "w",
+        "correct": 498,
+        "samples": 500,
+        "accuracy": 99.6
+      },
+      {
+        "symbol": "x",
+        "correct": 486,
+        "samples": 500,
+        "accuracy": 97.2
+      },
+      {
+        "symbol": "y",
+        "correct": 495,
+        "samples": 500,
+        "accuracy": 99.0
+      }
+    ]
+  },
+  {
+    "epoch": 13,
+    "loss": 0.09362119746985643,
+    "validation": [
+      {
+        "symbol": "a",
+        "correct": 485,
+        "samples": 500,
+        "accuracy": 97.0
+      },
+      {
+        "symbol": "b",
+        "correct": 490,
+        "samples": 500,
+        "accuracy": 98.0
+      },
+      {
+        "symbol": "c",
+        "correct": 495,
+        "samples": 500,
+        "accuracy": 99.0
+      },
+      {
+        "symbol": "d",
+        "correct": 500,
+        "samples": 500,
+        "accuracy": 100.0
+      },
+      {
+        "symbol": "f",
+        "correct": 500,
+        "samples": 500,
+        "accuracy": 100.0
+      },
+      {
+        "symbol": "h",
+        "correct": 465,
+        "samples": 500,
+        "accuracy": 93.0
+      },
+      {
+        "symbol": "i",
+        "correct": 499,
+        "samples": 500,
+        "accuracy": 99.8
+      },
+      {
+        "symbol": "j",
+        "correct": 471,
+        "samples": 500,
+        "accuracy": 94.2
+      },
+      {
+        "symbol": "k",
+        "correct": 499,
+        "samples": 500,
+        "accuracy": 99.8
+      },
+      {
+        "symbol": "l",
+        "correct": 485,
+        "samples": 500,
+        "accuracy": 97.0
+      },
+      {
+        "symbol": "m",
+        "correct": 500,
+        "samples": 500,
+        "accuracy": 100.0
+      },
+      {
+        "symbol": "n",
+        "correct": 413,
+        "samples": 500,
+        "accuracy": 82.6
+      },
+      {
+        "symbol": "o",
+        "correct": 496,
+        "samples": 500,
+        "accuracy": 99.2
+      },
+      {
+        "symbol": "p",
+        "correct": 498,
+        "samples": 500,
+        "accuracy": 99.6
+      },
+      {
+        "symbol": "q",
+        "correct": 488,
+        "samples": 500,
+        "accuracy": 97.6
+      },
+      {
+        "symbol": "r",
+        "correct": 480,
+        "samples": 500,
+        "accuracy": 96.0
+      },
+      {
+        "symbol": "s",
+        "correct": 475,
+        "samples": 500,
+        "accuracy": 95.0
+      },
+      {
+        "symbol": "t",
+        "correct": 495,
+        "samples": 500,
+        "accuracy": 99.0
+      },
+      {
+        "symbol": "u",
+        "correct": 477,
+        "samples": 500,
+        "accuracy": 95.4
+      },
+      {
+        "symbol": "v",
+        "correct": 496,
+        "samples": 500,
+        "accuracy": 99.2
+      },
+      {
+        "symbol": "w",
+        "correct": 499,
+        "samples": 500,
+        "accuracy": 99.8
+      },
+      {
+        "symbol": "x",
+        "correct": 482,
+        "samples": 500,
+        "accuracy": 96.4
+      },
+      {
+        "symbol": "y",
+        "correct": 456,
+        "samples": 500,
+        "accuracy": 91.2
+      }
+    ]
+  },
+  {
+    "epoch": 14,
+    "loss": 0.09133700067323187,
+    "validation": [
+      {
+        "symbol": "a",
+        "correct": 492,
+        "samples": 500,
+        "accuracy": 98.4
+      },
+      {
+        "symbol": "b",
+        "correct": 474,
+        "samples": 500,
+        "accuracy": 94.8
+      },
+      {
+        "symbol": "c",
+        "correct": 499,
+        "samples": 500,
+        "accuracy": 99.8
+      },
+      {
+        "symbol": "d",
+        "correct": 499,
+        "samples": 500,
+        "accuracy": 99.8
+      },
+      {
+        "symbol": "f",
+        "correct": 490,
+        "samples": 500,
+        "accuracy": 98.0
+      },
+      {
+        "symbol": "h",
+        "correct": 489,
+        "samples": 500,
+        "accuracy": 97.8
+      },
+      {
+        "symbol": "i",
+        "correct": 488,
+        "samples": 500,
+        "accuracy": 97.6
+      },
+      {
+        "symbol": "j",
+        "correct": 492,
+        "samples": 500,
+        "accuracy": 98.4
+      },
+      {
+        "symbol": "k",
+        "correct": 481,
+        "samples": 500,
+        "accuracy": 96.2
+      },
+      {
+        "symbol": "l",
+        "correct": 500,
+        "samples": 500,
+        "accuracy": 100.0
+      },
+      {
+        "symbol": "m",
+        "correct": 500,
+        "samples": 500,
+        "accuracy": 100.0
+      },
+      {
+        "symbol": "n",
+        "correct": 489,
+        "samples": 500,
+        "accuracy": 97.8
+      },
+      {
+        "symbol": "o",
+        "correct": 458,
+        "samples": 500,
+        "accuracy": 91.6
+      },
+      {
+        "symbol": "p",
+        "correct": 495,
+        "samples": 500,
+        "accuracy": 99.0
+      },
+      {
+        "symbol": "q",
+        "correct": 498,
+        "samples": 500,
+        "accuracy": 99.6
+      },
+      {
+        "symbol": "r",
+        "correct": 492,
+        "samples": 500,
+        "accuracy": 98.4
+      },
+      {
+        "symbol": "s",
+        "correct": 484,
+        "samples": 500,
+        "accuracy": 96.8
+      },
+      {
+        "symbol": "t",
+        "correct": 494,
+        "samples": 500,
+        "accuracy": 98.8
+      },
+      {
+        "symbol": "u",
+        "correct": 411,
+        "samples": 500,
+        "accuracy": 82.2
+      },
+      {
+        "symbol": "v",
+        "correct": 480,
+        "samples": 500,
+        "accuracy": 96.0
+      },
+      {
+        "symbol": "w",
+        "correct": 496,
+        "samples": 500,
+        "accuracy": 99.2
+      },
+      {
+        "symbol": "x",
+        "correct": 486,
+        "samples": 500,
+        "accuracy": 97.2
+      },
+      {
+        "symbol": "y",
+        "correct": 483,
+        "samples": 500,
+        "accuracy": 96.6
+      }
+    ]
+  },
+  {
+    "epoch": 15,
+    "loss": 0.07926019665210143,
+    "validation": [
+      {
+        "symbol": "a",
+        "correct": 493,
+        "samples": 500,
+        "accuracy": 98.6
+      },
+      {
+        "symbol": "b",
+        "correct": 488,
+        "samples": 500,
+        "accuracy": 97.6
+      },
+      {
+        "symbol": "c",
+        "correct": 493,
+        "samples": 500,
+        "accuracy": 98.6
+      },
+      {
+        "symbol": "d",
+        "correct": 500,
+        "samples": 500,
+        "accuracy": 100.0
+      },
+      {
+        "symbol": "f",
+        "correct": 500,
+        "samples": 500,
+        "accuracy": 100.0
+      },
+      {
+        "symbol": "h",
+        "correct": 491,
+        "samples": 500,
+        "accuracy": 98.2
+      },
+      {
+        "symbol": "i",
+        "correct": 487,
+        "samples": 500,
+        "accuracy": 97.4
+      },
+      {
+        "symbol": "j",
+        "correct": 497,
+        "samples": 500,
+        "accuracy": 99.4
+      },
+      {
+        "symbol": "k",
+        "correct": 495,
+        "samples": 500,
+        "accuracy": 99.0
+      },
+      {
+        "symbol": "l",
+        "correct": 499,
+        "samples": 500,
+        "accuracy": 99.8
+      },
+      {
+        "symbol": "m",
+        "correct": 500,
+        "samples": 500,
+        "accuracy": 100.0
+      },
+      {
+        "symbol": "n",
+        "correct": 478,
+        "samples": 500,
+        "accuracy": 95.6
+      },
+      {
+        "symbol": "o",
+        "correct": 490,
+        "samples": 500,
+        "accuracy": 98.0
+      },
+      {
+        "symbol": "p",
+        "correct": 498,
+        "samples": 500,
+        "accuracy": 99.6
+      },
+      {
+        "symbol": "q",
+        "correct": 496,
+        "samples": 500,
+        "accuracy": 99.2
+      },
+      {
+        "symbol": "r",
+        "correct": 493,
+        "samples": 500,
+        "accuracy": 98.6
+      },
+      {
+        "symbol": "s",
+        "correct": 489,
+        "samples": 500,
+        "accuracy": 97.8
+      },
+      {
+        "symbol": "t",
+        "correct": 498,
+        "samples": 500,
+        "accuracy": 99.6
+      },
+      {
+        "symbol": "u",
+        "correct": 471,
+        "samples": 500,
+        "accuracy": 94.2
+      },
+      {
+        "symbol": "v",
+        "correct": 493,
+        "samples": 500,
+        "accuracy": 98.6
+      },
+      {
+        "symbol": "w",
+        "correct": 500,
+        "samples": 500,
+        "accuracy": 100.0
+      },
+      {
+        "symbol": "x",
+        "correct": 478,
+        "samples": 500,
+        "accuracy": 95.6
+      },
+      {
+        "symbol": "y",
+        "correct": 481,
+        "samples": 500,
+        "accuracy": 96.2
+      }
+    ]
+  },
+  {
+    "epoch": 16,
+    "loss": 0.07866964563079502,
+    "validation": [
+      {
+        "symbol": "a",
+        "correct": 497,
+        "samples": 500,
+        "accuracy": 99.4
+      },
+      {
+        "symbol": "b",
+        "correct": 486,
+        "samples": 500,
+        "accuracy": 97.2
+      },
+      {
+        "symbol": "c",
+        "correct": 497,
+        "samples": 500,
+        "accuracy": 99.4
+      },
+      {
+        "symbol": "d",
+        "correct": 499,
+        "samples": 500,
+        "accuracy": 99.8
+      },
+      {
+        "symbol": "f",
+        "correct": 498,
+        "samples": 500,
+        "accuracy": 99.6
+      },
+      {
+        "symbol": "h",
+        "correct": 468,
+        "samples": 500,
+        "accuracy": 93.6
+      },
+      {
+        "symbol": "i",
+        "correct": 493,
+        "samples": 500,
+        "accuracy": 98.6
+      },
+      {
+        "symbol": "j",
+        "correct": 490,
+        "samples": 500,
+        "accuracy": 98.0
+      },
+      {
+        "symbol": "k",
+        "correct": 493,
+        "samples": 500,
+        "accuracy": 98.6
+      },
+      {
+        "symbol": "l",
+        "correct": 500,
+        "samples": 500,
+        "accuracy": 100.0
+      },
+      {
+        "symbol": "m",
+        "correct": 500,
+        "samples": 500,
+        "accuracy": 100.0
+      },
+      {
+        "symbol": "n",
+        "correct": 450,
+        "samples": 500,
+        "accuracy": 90.0
+      },
+      {
+        "symbol": "o",
+        "correct": 484,
+        "samples": 500,
+        "accuracy": 96.8
+      },
+      {
+        "symbol": "p",
+        "correct": 496,
+        "samples": 500,
+        "accuracy": 99.2
+      },
+      {
+        "symbol": "q",
+        "correct": 488,
+        "samples": 500,
+        "accuracy": 97.6
+      },
+      {
+        "symbol": "r",
+        "correct": 490,
+        "samples": 500,
+        "accuracy": 98.0
+      },
+      {
+        "symbol": "s",
+        "correct": 460,
+        "samples": 500,
+        "accuracy": 92.0
+      },
+      {
+        "symbol": "t",
+        "correct": 497,
+        "samples": 500,
+        "accuracy": 99.4
+      },
+      {
+        "symbol": "u",
+        "correct": 495,
+        "samples": 500,
+        "accuracy": 99.0
+      },
+      {
+        "symbol": "v",
+        "correct": 496,
+        "samples": 500,
+        "accuracy": 99.2
+      },
+      {
+        "symbol": "w",
+        "correct": 496,
+        "samples": 500,
+        "accuracy": 99.2
+      },
+      {
+        "symbol": "x",
+        "correct": 495,
+        "samples": 500,
+        "accuracy": 99.0
+      },
+      {
+        "symbol": "y",
+        "correct": 473,
+        "samples": 500,
+        "accuracy": 94.6
+      }
+    ]
+  },
+  {
+    "epoch": 17,
+    "loss": 0.06590449216767498,
+    "validation": [
+      {
+        "symbol": "a",
+        "correct": 485,
+        "samples": 500,
+        "accuracy": 97.0
+      },
+      {
+        "symbol": "b",
+        "correct": 495,
+        "samples": 500,
+        "accuracy": 99.0
+      },
+      {
+        "symbol": "c",
+        "correct": 497,
+        "samples": 500,
+        "accuracy": 99.4
+      },
+      {
+        "symbol": "d",
+        "correct": 500,
+        "samples": 500,
+        "accuracy": 100.0
+      },
+      {
+        "symbol": "f",
+        "correct": 500,
+        "samples": 500,
+        "accuracy": 100.0
+      },
+      {
+        "symbol": "h",
+        "correct": 480,
+        "samples": 500,
+        "accuracy": 96.0
+      },
+      {
+        "symbol": "i",
+        "correct": 494,
+        "samples": 500,
+        "accuracy": 98.8
+      },
+      {
+        "symbol": "j",
+        "correct": 497,
+        "samples": 500,
+        "accuracy": 99.4
+      },
+      {
+        "symbol": "k",
+        "correct": 495,
+        "samples": 500,
+        "accuracy": 99.0
+      },
+      {
+        "symbol": "l",
+        "correct": 498,
+        "samples": 500,
+        "accuracy": 99.6
+      },
+      {
+        "symbol": "m",
+        "correct": 500,
+        "samples": 500,
+        "accuracy": 100.0
+      },
+      {
+        "symbol": "n",
+        "correct": 477,
+        "samples": 500,
+        "accuracy": 95.4
+      },
+      {
+        "symbol": "o",
+        "correct": 459,
+        "samples": 500,
+        "accuracy": 91.8
+      },
+      {
+        "symbol": "p",
+        "correct": 497,
+        "samples": 500,
+        "accuracy": 99.4
+      },
+      {
+        "symbol": "q",
+        "correct": 498,
+        "samples": 500,
+        "accuracy": 99.6
+      },
+      {
+        "symbol": "r",
+        "correct": 485,
+        "samples": 500,
+        "accuracy": 97.0
+      },
+      {
+        "symbol": "s",
+        "correct": 500,
+        "samples": 500,
+        "accuracy": 100.0
+      },
+      {
+        "symbol": "t",
+        "correct": 495,
+        "samples": 500,
+        "accuracy": 99.0
+      },
+      {
+        "symbol": "u",
+        "correct": 483,
+        "samples": 500,
+        "accuracy": 96.6
+      },
+      {
+        "symbol": "v",
+        "correct": 490,
+        "samples": 500,
+        "accuracy": 98.0
+      },
+      {
+        "symbol": "w",
+        "correct": 500,
+        "samples": 500,
+        "accuracy": 100.0
+      },
+      {
+        "symbol": "x",
+        "correct": 497,
+        "samples": 500,
+        "accuracy": 99.4
+      },
+      {
+        "symbol": "y",
+        "correct": 487,
+        "samples": 500,
+        "accuracy": 97.4
+      }
+    ]
+  },
+  {
+    "epoch": 18,
+    "loss": 0.06149451356348784,
+    "validation": [
+      {
+        "symbol": "a",
+        "correct": 494,
+        "samples": 500,
+        "accuracy": 98.8
+      },
+      {
+        "symbol": "b",
+        "correct": 471,
+        "samples": 500,
+        "accuracy": 94.2
+      },
+      {
+        "symbol": "c",
+        "correct": 493,
+        "samples": 500,
+        "accuracy": 98.6
+      },
+      {
+        "symbol": "d",
+        "correct": 499,
+        "samples": 500,
+        "accuracy": 99.8
+      },
+      {
+        "symbol": "f",
+        "correct": 500,
+        "samples": 500,
+        "accuracy": 100.0
+      },
+      {
+        "symbol": "h",
+        "correct": 494,
+        "samples": 500,
+        "accuracy": 98.8
+      },
+      {
+        "symbol": "i",
+        "correct": 498,
+        "samples": 500,
+        "accuracy": 99.6
+      },
+      {
+        "symbol": "j",
+        "correct": 478,
+        "samples": 500,
+        "accuracy": 95.6
+      },
+      {
+        "symbol": "k",
+        "correct": 500,
+        "samples": 500,
+        "accuracy": 100.0
+      },
+      {
+        "symbol": "l",
+        "correct": 498,
+        "samples": 500,
+        "accuracy": 99.6
+      },
+      {
+        "symbol": "m",
+        "correct": 500,
+        "samples": 500,
+        "accuracy": 100.0
+      },
+      {
+        "symbol": "n",
+        "correct": 483,
+        "samples": 500,
+        "accuracy": 96.6
+      },
+      {
+        "symbol": "o",
+        "correct": 478,
+        "samples": 500,
+        "accuracy": 95.6
+      },
+      {
+        "symbol": "p",
+        "correct": 492,
+        "samples": 500,
+        "accuracy": 98.4
+      },
+      {
+        "symbol": "q",
+        "correct": 500,
+        "samples": 500,
+        "accuracy": 100.0
+      },
+      {
+        "symbol": "r",
+        "correct": 497,
+        "samples": 500,
+        "accuracy": 99.4
+      },
+      {
+        "symbol": "s",
+        "correct": 431,
+        "samples": 500,
+        "accuracy": 86.2
+      },
+      {
+        "symbol": "t",
+        "correct": 495,
+        "samples": 500,
+        "accuracy": 99.0
+      },
+      {
+        "symbol": "u",
+        "correct": 479,
+        "samples": 500,
+        "accuracy": 95.8
+      },
+      {
+        "symbol": "v",
+        "correct": 497,
+        "samples": 500,
+        "accuracy": 99.4
+      },
+      {
+        "symbol": "w",
+        "correct": 497,
+        "samples": 500,
+        "accuracy": 99.4
+      },
+      {
+        "symbol": "x",
+        "correct": 495,
+        "samples": 500,
+        "accuracy": 99.0
+      },
+      {
+        "symbol": "y",
+        "correct": 488,
+        "samples": 500,
+        "accuracy": 97.6
+      }
+    ]
+  },
+  {
+    "epoch": 19,
+    "loss": 0.0602712523781735,
+    "validation": [
+      {
+        "symbol": "a",
+        "correct": 493,
+        "samples": 500,
+        "accuracy": 98.6
+      },
+      {
+        "symbol": "b",
+        "correct": 495,
+        "samples": 500,
+        "accuracy": 99.0
+      },
+      {
+        "symbol": "c",
+        "correct": 500,
+        "samples": 500,
+        "accuracy": 100.0
+      },
+      {
+        "symbol": "d",
+        "correct": 500,
+        "samples": 500,
+        "accuracy": 100.0
+      },
+      {
+        "symbol": "f",
+        "correct": 500,
+        "samples": 500,
+        "accuracy": 100.0
+      },
+      {
+        "symbol": "h",
+        "correct": 489,
+        "samples": 500,
+        "accuracy": 97.8
+      },
+      {
+        "symbol": "i",
+        "correct": 494,
+        "samples": 500,
+        "accuracy": 98.8
+      },
+      {
+        "symbol": "j",
+        "correct": 498,
+        "samples": 500,
+        "accuracy": 99.6
+      },
+      {
+        "symbol": "k",
+        "correct": 494,
+        "samples": 500,
+        "accuracy": 98.8
+      },
+      {
+        "symbol": "l",
+        "correct": 498,
+        "samples": 500,
+        "accuracy": 99.6
+      },
+      {
+        "symbol": "m",
+        "correct": 500,
+        "samples": 500,
+        "accuracy": 100.0
+      },
+      {
+        "symbol": "n",
+        "correct": 490,
+        "samples": 500,
+        "accuracy": 98.0
+      },
+      {
+        "symbol": "o",
+        "correct": 496,
+        "samples": 500,
+        "accuracy": 99.2
+      },
+      {
+        "symbol": "p",
+        "correct": 494,
+        "samples": 500,
+        "accuracy": 98.8
+      },
+      {
+        "symbol": "q",
+        "correct": 495,
+        "samples": 500,
+        "accuracy": 99.0
+      },
+      {
+        "symbol": "r",
+        "correct": 495,
+        "samples": 500,
+        "accuracy": 99.0
+      },
+      {
+        "symbol": "s",
+        "correct": 486,
+        "samples": 500,
+        "accuracy": 97.2
+      },
+      {
+        "symbol": "t",
+        "correct": 488,
+        "samples": 500,
+        "accuracy": 97.6
+      },
+      {
+        "symbol": "u",
+        "correct": 461,
+        "samples": 500,
+        "accuracy": 92.2
+      },
+      {
+        "symbol": "v",
+        "correct": 477,
+        "samples": 500,
+        "accuracy": 95.4
+      },
+      {
+        "symbol": "w",
+        "correct": 500,
+        "samples": 500,
+        "accuracy": 100.0
+      },
+      {
+        "symbol": "x",
+        "correct": 493,
+        "samples": 500,
+        "accuracy": 98.6
+      },
+      {
+        "symbol": "y",
+        "correct": 498,
+        "samples": 500,
+        "accuracy": 99.6
+      }
+    ]
+  },
+  {
+    "epoch": 20,
+    "loss": 0.05563059062413547,
+    "validation": [
+      {
+        "symbol": "a",
+        "correct": 473,
+        "samples": 500,
+        "accuracy": 94.6
+      },
+      {
+        "symbol": "b",
+        "correct": 494,
+        "samples": 500,
+        "accuracy": 98.8
+      },
+      {
+        "symbol": "c",
+        "correct": 500,
+        "samples": 500,
+        "accuracy": 100.0
+      },
+      {
+        "symbol": "d",
+        "correct": 500,
+        "samples": 500,
+        "accuracy": 100.0
+      },
+      {
+        "symbol": "f",
+        "correct": 500,
+        "samples": 500,
+        "accuracy": 100.0
+      },
+      {
+        "symbol": "h",
+        "correct": 465,
+        "samples": 500,
+        "accuracy": 93.0
+      },
+      {
+        "symbol": "i",
+        "correct": 487,
+        "samples": 500,
+        "accuracy": 97.4
+      },
+      {
+        "symbol": "j",
+        "correct": 498,
+        "samples": 500,
+        "accuracy": 99.6
+      },
+      {
+        "symbol": "k",
+        "correct": 497,
+        "samples": 500,
+        "accuracy": 99.4
+      },
+      {
+        "symbol": "l",
+        "correct": 498,
+        "samples": 500,
+        "accuracy": 99.6
+      },
+      {
+        "symbol": "m",
+        "correct": 500,
+        "samples": 500,
+        "accuracy": 100.0
+      },
+      {
+        "symbol": "n",
+        "correct": 473,
+        "samples": 500,
+        "accuracy": 94.6
+      },
+      {
+        "symbol": "o",
+        "correct": 489,
+        "samples": 500,
+        "accuracy": 97.8
+      },
+      {
+        "symbol": "p",
+        "correct": 500,
+        "samples": 500,
+        "accuracy": 100.0
+      },
+      {
+        "symbol": "q",
+        "correct": 493,
+        "samples": 500,
+        "accuracy": 98.6
+      },
+      {
+        "symbol": "r",
+        "correct": 499,
+        "samples": 500,
+        "accuracy": 99.8
+      },
+      {
+        "symbol": "s",
+        "correct": 482,
+        "samples": 500,
+        "accuracy": 96.4
+      },
+      {
+        "symbol": "t",
+        "correct": 498,
+        "samples": 500,
+        "accuracy": 99.6
+      },
+      {
+        "symbol": "u",
+        "correct": 486,
+        "samples": 500,
+        "accuracy": 97.2
+      },
+      {
+        "symbol": "v",
+        "correct": 449,
+        "samples": 500,
+        "accuracy": 89.8
+      },
+      {
+        "symbol": "w",
+        "correct": 498,
+        "samples": 500,
+        "accuracy": 99.6
+      },
+      {
+        "symbol": "x",
+        "correct": 498,
+        "samples": 500,
+        "accuracy": 99.6
+      },
+      {
+        "symbol": "y",
+        "correct": 495,
+        "samples": 500,
+        "accuracy": 99.0
+      }
+    ]
+  },
+  {
+    "epoch": 21,
+    "loss": 0.0487906110027562,
+    "validation": [
+      {
+        "symbol": "a",
+        "correct": 477,
+        "samples": 500,
+        "accuracy": 95.4
+      },
+      {
+        "symbol": "b",
+        "correct": 495,
+        "samples": 500,
+        "accuracy": 99.0
+      },
+      {
+        "symbol": "c",
+        "correct": 495,
+        "samples": 500,
+        "accuracy": 99.0
+      },
+      {
+        "symbol": "d",
+        "correct": 500,
+        "samples": 500,
+        "accuracy": 100.0
+      },
+      {
+        "symbol": "f",
+        "correct": 500,
+        "samples": 500,
+        "accuracy": 100.0
+      },
+      {
+        "symbol": "h",
+        "correct": 479,
+        "samples": 500,
+        "accuracy": 95.8
+      },
+      {
+        "symbol": "i",
+        "correct": 497,
+        "samples": 500,
+        "accuracy": 99.4
+      },
+      {
+        "symbol": "j",
+        "correct": 497,
+        "samples": 500,
+        "accuracy": 99.4
+      },
+      {
+        "symbol": "k",
+        "correct": 499,
+        "samples": 500,
+        "accuracy": 99.8
+      },
+      {
+        "symbol": "l",
+        "correct": 500,
+        "samples": 500,
+        "accuracy": 100.0
+      },
+      {
+        "symbol": "m",
+        "correct": 500,
+        "samples": 500,
+        "accuracy": 100.0
+      },
+      {
+        "symbol": "n",
+        "correct": 488,
+        "samples": 500,
+        "accuracy": 97.6
+      },
+      {
+        "symbol": "o",
+        "correct": 499,
+        "samples": 500,
+        "accuracy": 99.8
+      },
+      {
+        "symbol": "p",
+        "correct": 498,
+        "samples": 500,
+        "accuracy": 99.6
+      },
+      {
+        "symbol": "q",
+        "correct": 496,
+        "samples": 500,
+        "accuracy": 99.2
+      },
+      {
+        "symbol": "r",
+        "correct": 495,
+        "samples": 500,
+        "accuracy": 99.0
+      },
+      {
+        "symbol": "s",
+        "correct": 499,
+        "samples": 500,
+        "accuracy": 99.8
+      },
+      {
+        "symbol": "t",
+        "correct": 496,
+        "samples": 500,
+        "accuracy": 99.2
+      },
+      {
+        "symbol": "u",
+        "correct": 433,
+        "samples": 500,
+        "accuracy": 86.6
+      },
+      {
+        "symbol": "v",
+        "correct": 472,
+        "samples": 500,
+        "accuracy": 94.4
+      },
+      {
+        "symbol": "w",
+        "correct": 500,
+        "samples": 500,
+        "accuracy": 100.0
+      },
+      {
+        "symbol": "x",
+        "correct": 499,
+        "samples": 500,
+        "accuracy": 99.8
+      },
+      {
+        "symbol": "y",
+        "correct": 495,
+        "samples": 500,
+        "accuracy": 99.0
+      }
+    ]
+  },
+  {
+    "epoch": 22,
+    "loss": 0.04696413679420948,
+    "validation": [
+      {
+        "symbol": "a",
+        "correct": 497,
+        "samples": 500,
+        "accuracy": 99.4
+      },
+      {
+        "symbol": "b",
+        "correct": 490,
+        "samples": 500,
+        "accuracy": 98.0
+      },
+      {
+        "symbol": "c",
+        "correct": 480,
+        "samples": 500,
+        "accuracy": 96.0
+      },
+      {
+        "symbol": "d",
+        "correct": 500,
+        "samples": 500,
+        "accuracy": 100.0
+      },
+      {
+        "symbol": "f",
+        "correct": 500,
+        "samples": 500,
+        "accuracy": 100.0
+      },
+      {
+        "symbol": "h",
+        "correct": 490,
+        "samples": 500,
+        "accuracy": 98.0
+      },
+      {
+        "symbol": "i",
+        "correct": 498,
+        "samples": 500,
+        "accuracy": 99.6
+      },
+      {
+        "symbol": "j",
+        "correct": 498,
+        "samples": 500,
+        "accuracy": 99.6
+      },
+      {
+        "symbol": "k",
+        "correct": 496,
+        "samples": 500,
+        "accuracy": 99.2
+      },
+      {
+        "symbol": "l",
+        "correct": 500,
+        "samples": 500,
+        "accuracy": 100.0
+      },
+      {
+        "symbol": "m",
+        "correct": 500,
+        "samples": 500,
+        "accuracy": 100.0
+      },
+      {
+        "symbol": "n",
+        "correct": 492,
+        "samples": 500,
+        "accuracy": 98.4
+      },
+      {
+        "symbol": "o",
+        "correct": 492,
+        "samples": 500,
+        "accuracy": 98.4
+      },
+      {
+        "symbol": "p",
+        "correct": 498,
+        "samples": 500,
+        "accuracy": 99.6
+      },
+      {
+        "symbol": "q",
+        "correct": 490,
+        "samples": 500,
+        "accuracy": 98.0
+      },
+      {
+        "symbol": "r",
+        "correct": 498,
+        "samples": 500,
+        "accuracy": 99.6
+      },
+      {
+        "symbol": "s",
+        "correct": 457,
+        "samples": 500,
+        "accuracy": 91.4
+      },
+      {
+        "symbol": "t",
+        "correct": 498,
+        "samples": 500,
+        "accuracy": 99.6
+      },
+      {
+        "symbol": "u",
+        "correct": 490,
+        "samples": 500,
+        "accuracy": 98.0
+      },
+      {
+        "symbol": "v",
+        "correct": 494,
+        "samples": 500,
+        "accuracy": 98.8
+      },
+      {
+        "symbol": "w",
+        "correct": 495,
+        "samples": 500,
+        "accuracy": 99.0
+      },
+      {
+        "symbol": "x",
+        "correct": 499,
+        "samples": 500,
+        "accuracy": 99.8
+      },
+      {
+        "symbol": "y",
+        "correct": 486,
+        "samples": 500,
+        "accuracy": 97.2
+      }
+    ]
+  },
+  {
+    "epoch": 23,
+    "loss": 0.04578432990416237,
+    "validation": [
+      {
+        "symbol": "a",
+        "correct": 491,
+        "samples": 500,
+        "accuracy": 98.2
+      },
+      {
+        "symbol": "b",
+        "correct": 489,
+        "samples": 500,
+        "accuracy": 97.8
+      },
+      {
+        "symbol": "c",
+        "correct": 493,
+        "samples": 500,
+        "accuracy": 98.6
+      },
+      {
+        "symbol": "d",
+        "correct": 498,
+        "samples": 500,
+        "accuracy": 99.6
+      },
+      {
+        "symbol": "f",
+        "correct": 499,
+        "samples": 500,
+        "accuracy": 99.8
+      },
+      {
+        "symbol": "h",
+        "correct": 498,
+        "samples": 500,
+        "accuracy": 99.6
+      },
+      {
+        "symbol": "i",
+        "correct": 499,
+        "samples": 500,
+        "accuracy": 99.8
+      },
+      {
+        "symbol": "j",
+        "correct": 500,
+        "samples": 500,
+        "accuracy": 100.0
+      },
+      {
+        "symbol": "k",
+        "correct": 492,
+        "samples": 500,
+        "accuracy": 98.4
+      },
+      {
+        "symbol": "l",
+        "correct": 498,
+        "samples": 500,
+        "accuracy": 99.6
+      },
+      {
+        "symbol": "m",
+        "correct": 500,
+        "samples": 500,
+        "accuracy": 100.0
+      },
+      {
+        "symbol": "n",
+        "correct": 473,
+        "samples": 500,
+        "accuracy": 94.6
+      },
+      {
+        "symbol": "o",
+        "correct": 493,
+        "samples": 500,
+        "accuracy": 98.6
+      },
+      {
+        "symbol": "p",
+        "correct": 496,
+        "samples": 500,
+        "accuracy": 99.2
+      },
+      {
+        "symbol": "q",
+        "correct": 493,
+        "samples": 500,
+        "accuracy": 98.6
+      },
+      {
+        "symbol": "r",
+        "correct": 496,
+        "samples": 500,
+        "accuracy": 99.2
+      },
+      {
+        "symbol": "s",
+        "correct": 500,
+        "samples": 500,
+        "accuracy": 100.0
+      },
+      {
+        "symbol": "t",
+        "correct": 496,
+        "samples": 500,
+        "accuracy": 99.2
+      },
+      {
+        "symbol": "u",
+        "correct": 500,
+        "samples": 500,
+        "accuracy": 100.0
+      },
+      {
+        "symbol": "v",
+        "correct": 489,
+        "samples": 500,
+        "accuracy": 97.8
+      },
+      {
+        "symbol": "w",
+        "correct": 495,
+        "samples": 500,
+        "accuracy": 99.0
+      },
+      {
+        "symbol": "x",
+        "correct": 498,
+        "samples": 500,
+        "accuracy": 99.6
+      },
+      {
+        "symbol": "y",
+        "correct": 493,
+        "samples": 500,
+        "accuracy": 98.6
+      }
+    ]
+  },
+  {
+    "epoch": 24,
+    "loss": 0.04370172164232834,
+    "validation": [
+      {
+        "symbol": "a",
+        "correct": 483,
+        "samples": 500,
+        "accuracy": 96.6
+      },
+      {
+        "symbol": "b",
+        "correct": 475,
+        "samples": 500,
+        "accuracy": 95.0
+      },
+      {
+        "symbol": "c",
+        "correct": 496,
+        "samples": 500,
+        "accuracy": 99.2
+      },
+      {
+        "symbol": "d",
+        "correct": 500,
+        "samples": 500,
+        "accuracy": 100.0
+      },
+      {
+        "symbol": "f",
+        "correct": 500,
+        "samples": 500,
+        "accuracy": 100.0
+      },
+      {
+        "symbol": "h",
+        "correct": 500,
+        "samples": 500,
+        "accuracy": 100.0
+      },
+      {
+        "symbol": "i",
+        "correct": 495,
+        "samples": 500,
+        "accuracy": 99.0
+      },
+      {
+        "symbol": "j",
+        "correct": 500,
+        "samples": 500,
+        "accuracy": 100.0
+      },
+      {
+        "symbol": "k",
+        "correct": 499,
+        "samples": 500,
+        "accuracy": 99.8
+      },
+      {
+        "symbol": "l",
+        "correct": 496,
+        "samples": 500,
+        "accuracy": 99.2
+      },
+      {
+        "symbol": "m",
+        "correct": 500,
+        "samples": 500,
+        "accuracy": 100.0
+      },
+      {
+        "symbol": "n",
+        "correct": 452,
+        "samples": 500,
+        "accuracy": 90.4
+      },
+      {
+        "symbol": "o",
+        "correct": 499,
+        "samples": 500,
+        "accuracy": 99.8
+      },
+      {
+        "symbol": "p",
+        "correct": 499,
+        "samples": 500,
+        "accuracy": 99.8
+      },
+      {
+        "symbol": "q",
+        "correct": 493,
+        "samples": 500,
+        "accuracy": 98.6
+      },
+      {
+        "symbol": "r",
+        "correct": 493,
+        "samples": 500,
+        "accuracy": 98.6
+      },
+      {
+        "symbol": "s",
+        "correct": 496,
+        "samples": 500,
+        "accuracy": 99.2
+      },
+      {
+        "symbol": "t",
+        "correct": 493,
+        "samples": 500,
+        "accuracy": 98.6
+      },
+      {
+        "symbol": "u",
+        "correct": 473,
+        "samples": 500,
+        "accuracy": 94.6
+      },
+      {
+        "symbol": "v",
+        "correct": 479,
+        "samples": 500,
+        "accuracy": 95.8
+      },
+      {
+        "symbol": "w",
+        "correct": 498,
+        "samples": 500,
+        "accuracy": 99.6
+      },
+      {
+        "symbol": "x",
+        "correct": 500,
+        "samples": 500,
+        "accuracy": 100.0
+      },
+      {
+        "symbol": "y",
+        "correct": 493,
+        "samples": 500,
+        "accuracy": 98.6
+      }
+    ]
+  },
+  {
+    "epoch": 25,
+    "loss": 0.0386936168981635,
+    "validation": [
+      {
+        "symbol": "a",
+        "correct": 488,
+        "samples": 500,
+        "accuracy": 97.6
+      },
+      {
+        "symbol": "b",
+        "correct": 489,
+        "samples": 500,
+        "accuracy": 97.8
+      },
+      {
+        "symbol": "c",
+        "correct": 494,
+        "samples": 500,
+        "accuracy": 98.8
+      },
+      {
+        "symbol": "d",
+        "correct": 500,
+        "samples": 500,
+        "accuracy": 100.0
+      },
+      {
+        "symbol": "f",
+        "correct": 500,
+        "samples": 500,
+        "accuracy": 100.0
+      },
+      {
+        "symbol": "h",
+        "correct": 497,
+        "samples": 500,
+        "accuracy": 99.4
+      },
+      {
+        "symbol": "i",
+        "correct": 500,
+        "samples": 500,
+        "accuracy": 100.0
+      },
+      {
+        "symbol": "j",
+        "correct": 499,
+        "samples": 500,
+        "accuracy": 99.8
+      },
+      {
+        "symbol": "k",
+        "correct": 499,
+        "samples": 500,
+        "accuracy": 99.8
+      },
+      {
+        "symbol": "l",
+        "correct": 499,
+        "samples": 500,
+        "accuracy": 99.8
+      },
+      {
+        "symbol": "m",
+        "correct": 500,
+        "samples": 500,
+        "accuracy": 100.0
+      },
+      {
+        "symbol": "n",
+        "correct": 480,
+        "samples": 500,
+        "accuracy": 96.0
+      },
+      {
+        "symbol": "o",
+        "correct": 496,
+        "samples": 500,
+        "accuracy": 99.2
+      },
+      {
+        "symbol": "p",
+        "correct": 496,
+        "samples": 500,
+        "accuracy": 99.2
+      },
+      {
+        "symbol": "q",
+        "correct": 495,
+        "samples": 500,
+        "accuracy": 99.0
+      },
+      {
+        "symbol": "r",
+        "correct": 479,
+        "samples": 500,
+        "accuracy": 95.8
+      },
+      {
+        "symbol": "s",
+        "correct": 499,
+        "samples": 500,
+        "accuracy": 99.8
+      },
+      {
+        "symbol": "t",
+        "correct": 499,
+        "samples": 500,
+        "accuracy": 99.8
+      },
+      {
+        "symbol": "u",
+        "correct": 491,
+        "samples": 500,
+        "accuracy": 98.2
+      },
+      {
+        "symbol": "v",
+        "correct": 495,
+        "samples": 500,
+        "accuracy": 99.0
+      },
+      {
+        "symbol": "w",
+        "correct": 500,
+        "samples": 500,
+        "accuracy": 100.0
+      },
+      {
+        "symbol": "x",
+        "correct": 498,
+        "samples": 500,
+        "accuracy": 99.6
+      },
+      {
+        "symbol": "y",
+        "correct": 497,
+        "samples": 500,
+        "accuracy": 99.4
+      }
+    ]
+  },
+  {
+    "epoch": 26,
+    "loss": 0.03739310233878053,
+    "validation": [
+      {
+        "symbol": "a",
+        "correct": 492,
+        "samples": 500,
+        "accuracy": 98.4
+      },
+      {
+        "symbol": "b",
+        "correct": 486,
+        "samples": 500,
+        "accuracy": 97.2
+      },
+      {
+        "symbol": "c",
+        "correct": 492,
+        "samples": 500,
+        "accuracy": 98.4
+      },
+      {
+        "symbol": "d",
+        "correct": 500,
+        "samples": 500,
+        "accuracy": 100.0
+      },
+      {
+        "symbol": "f",
+        "correct": 500,
+        "samples": 500,
+        "accuracy": 100.0
+      },
+      {
+        "symbol": "h",
+        "correct": 497,
+        "samples": 500,
+        "accuracy": 99.4
+      },
+      {
+        "symbol": "i",
+        "correct": 500,
+        "samples": 500,
+        "accuracy": 100.0
+      },
+      {
+        "symbol": "j",
+        "correct": 499,
+        "samples": 500,
+        "accuracy": 99.8
+      },
+      {
+        "symbol": "k",
+        "correct": 499,
+        "samples": 500,
+        "accuracy": 99.8
+      },
+      {
+        "symbol": "l",
+        "correct": 499,
+        "samples": 500,
+        "accuracy": 99.8
+      },
+      {
+        "symbol": "m",
+        "correct": 500,
+        "samples": 500,
+        "accuracy": 100.0
+      },
+      {
+        "symbol": "n",
+        "correct": 442,
+        "samples": 500,
+        "accuracy": 88.4
+      },
+      {
+        "symbol": "o",
+        "correct": 498,
+        "samples": 500,
+        "accuracy": 99.6
+      },
+      {
+        "symbol": "p",
+        "correct": 497,
+        "samples": 500,
+        "accuracy": 99.4
+      },
+      {
+        "symbol": "q",
+        "correct": 498,
+        "samples": 500,
+        "accuracy": 99.6
+      },
+      {
+        "symbol": "r",
+        "correct": 496,
+        "samples": 500,
+        "accuracy": 99.2
+      },
+      {
+        "symbol": "s",
+        "correct": 500,
+        "samples": 500,
+        "accuracy": 100.0
+      },
+      {
+        "symbol": "t",
+        "correct": 496,
+        "samples": 500,
+        "accuracy": 99.2
+      },
+      {
+        "symbol": "u",
+        "correct": 474,
+        "samples": 500,
+        "accuracy": 94.8
+      },
+      {
+        "symbol": "v",
+        "correct": 491,
+        "samples": 500,
+        "accuracy": 98.2
+      },
+      {
+        "symbol": "w",
+        "correct": 499,
+        "samples": 500,
+        "accuracy": 99.8
+      },
+      {
+        "symbol": "x",
+        "correct": 497,
+        "samples": 500,
+        "accuracy": 99.4
+      },
+      {
+        "symbol": "y",
+        "correct": 498,
+        "samples": 500,
+        "accuracy": 99.6
+      }
+    ]
+  },
+  {
+    "epoch": 27,
+    "loss": 0.03684000195692415,
+    "validation": [
+      {
+        "symbol": "a",
+        "correct": 491,
+        "samples": 500,
+        "accuracy": 98.2
+      },
+      {
+        "symbol": "b",
+        "correct": 498,
+        "samples": 500,
+        "accuracy": 99.6
+      },
+      {
+        "symbol": "c",
+        "correct": 494,
+        "samples": 500,
+        "accuracy": 98.8
+      },
+      {
+        "symbol": "d",
+        "correct": 500,
+        "samples": 500,
+        "accuracy": 100.0
+      },
+      {
+        "symbol": "f",
+        "correct": 500,
+        "samples": 500,
+        "accuracy": 100.0
+      },
+      {
+        "symbol": "h",
+        "correct": 477,
+        "samples": 500,
+        "accuracy": 95.4
+      },
+      {
+        "symbol": "i",
+        "correct": 499,
+        "samples": 500,
+        "accuracy": 99.8
+      },
+      {
+        "symbol": "j",
+        "correct": 497,
+        "samples": 500,
+        "accuracy": 99.4
+      },
+      {
+        "symbol": "k",
+        "correct": 498,
+        "samples": 500,
+        "accuracy": 99.6
+      },
+      {
+        "symbol": "l",
+        "correct": 492,
+        "samples": 500,
+        "accuracy": 98.4
+      },
+      {
+        "symbol": "m",
+        "correct": 500,
+        "samples": 500,
+        "accuracy": 100.0
+      },
+      {
+        "symbol": "n",
+        "correct": 485,
+        "samples": 500,
+        "accuracy": 97.0
+      },
+      {
+        "symbol": "o",
+        "correct": 486,
+        "samples": 500,
+        "accuracy": 97.2
+      },
+      {
+        "symbol": "p",
+        "correct": 497,
+        "samples": 500,
+        "accuracy": 99.4
+      },
+      {
+        "symbol": "q",
+        "correct": 499,
+        "samples": 500,
+        "accuracy": 99.8
+      },
+      {
+        "symbol": "r",
+        "correct": 469,
+        "samples": 500,
+        "accuracy": 93.8
+      },
+      {
+        "symbol": "s",
+        "correct": 500,
+        "samples": 500,
+        "accuracy": 100.0
+      },
+      {
+        "symbol": "t",
+        "correct": 500,
+        "samples": 500,
+        "accuracy": 100.0
+      },
+      {
+        "symbol": "u",
+        "correct": 497,
+        "samples": 500,
+        "accuracy": 99.4
+      },
+      {
+        "symbol": "v",
+        "correct": 496,
+        "samples": 500,
+        "accuracy": 99.2
+      },
+      {
+        "symbol": "w",
+        "correct": 500,
+        "samples": 500,
+        "accuracy": 100.0
+      },
+      {
+        "symbol": "x",
+        "correct": 498,
+        "samples": 500,
+        "accuracy": 99.6
+      },
+      {
+        "symbol": "y",
+        "correct": 487,
+        "samples": 500,
+        "accuracy": 97.4
+      }
+    ]
+  },
+  {
+    "epoch": 28,
+    "loss": 0.03433610182676626,
+    "validation": [
+      {
+        "symbol": "a",
+        "correct": 496,
+        "samples": 500,
+        "accuracy": 99.2
+      },
+      {
+        "symbol": "b",
+        "correct": 438,
+        "samples": 500,
+        "accuracy": 87.6
+      },
+      {
+        "symbol": "c",
+        "correct": 500,
+        "samples": 500,
+        "accuracy": 100.0
+      },
+      {
+        "symbol": "d",
+        "correct": 498,
+        "samples": 500,
+        "accuracy": 99.6
+      },
+      {
+        "symbol": "f",
+        "correct": 500,
+        "samples": 500,
+        "accuracy": 100.0
+      },
+      {
+        "symbol": "h",
+        "correct": 500,
+        "samples": 500,
+        "accuracy": 100.0
+      },
+      {
+        "symbol": "i",
+        "correct": 497,
+        "samples": 500,
+        "accuracy": 99.4
+      },
+      {
+        "symbol": "j",
+        "correct": 500,
+        "samples": 500,
+        "accuracy": 100.0
+      },
+      {
+        "symbol": "k",
+        "correct": 497,
+        "samples": 500,
+        "accuracy": 99.4
+      },
+      {
+        "symbol": "l",
+        "correct": 496,
+        "samples": 500,
+        "accuracy": 99.2
+      },
+      {
+        "symbol": "m",
+        "correct": 500,
+        "samples": 500,
+        "accuracy": 100.0
+      },
+      {
+        "symbol": "n",
+        "correct": 492,
+        "samples": 500,
+        "accuracy": 98.4
+      },
+      {
+        "symbol": "o",
+        "correct": 498,
+        "samples": 500,
+        "accuracy": 99.6
+      },
+      {
+        "symbol": "p",
+        "correct": 499,
+        "samples": 500,
+        "accuracy": 99.8
+      },
+      {
+        "symbol": "q",
+        "correct": 498,
+        "samples": 500,
+        "accuracy": 99.6
+      },
+      {
+        "symbol": "r",
+        "correct": 497,
+        "samples": 500,
+        "accuracy": 99.4
+      },
+      {
+        "symbol": "s",
+        "correct": 491,
+        "samples": 500,
+        "accuracy": 98.2
+      },
+      {
+        "symbol": "t",
+        "correct": 498,
+        "samples": 500,
+        "accuracy": 99.6
+      },
+      {
+        "symbol": "u",
+        "correct": 464,
+        "samples": 500,
+        "accuracy": 92.8
+      },
+      {
+        "symbol": "v",
+        "correct": 487,
+        "samples": 500,
+        "accuracy": 97.4
+      },
+      {
+        "symbol": "w",
+        "correct": 500,
+        "samples": 500,
+        "accuracy": 100.0
+      },
+      {
+        "symbol": "x",
+        "correct": 499,
+        "samples": 500,
+        "accuracy": 99.8
+      },
+      {
+        "symbol": "y",
+        "correct": 499,
+        "samples": 500,
+        "accuracy": 99.8
+      }
+    ]
+  },
+  {
+    "epoch": 29,
+    "loss": 0.030123594442139502,
+    "validation": [
+      {
+        "symbol": "a",
+        "correct": 496,
+        "samples": 500,
+        "accuracy": 99.2
+      },
+      {
+        "symbol": "b",
+        "correct": 493,
+        "samples": 500,
+        "accuracy": 98.6
+      },
+      {
+        "symbol": "c",
+        "correct": 495,
+        "samples": 500,
+        "accuracy": 99.0
+      },
+      {
+        "symbol": "d",
+        "correct": 500,
+        "samples": 500,
+        "accuracy": 100.0
+      },
+      {
+        "symbol": "f",
+        "correct": 500,
+        "samples": 500,
+        "accuracy": 100.0
+      },
+      {
+        "symbol": "h",
+        "correct": 498,
+        "samples": 500,
+        "accuracy": 99.6
+      },
+      {
+        "symbol": "i",
+        "correct": 500,
+        "samples": 500,
+        "accuracy": 100.0
+      },
+      {
+        "symbol": "j",
+        "correct": 499,
+        "samples": 500,
+        "accuracy": 99.8
+      },
+      {
+        "symbol": "k",
+        "correct": 492,
+        "samples": 500,
+        "accuracy": 98.4
+      },
+      {
+        "symbol": "l",
+        "correct": 500,
+        "samples": 500,
+        "accuracy": 100.0
+      },
+      {
+        "symbol": "m",
+        "correct": 500,
+        "samples": 500,
+        "accuracy": 100.0
+      },
+      {
+        "symbol": "n",
+        "correct": 493,
+        "samples": 500,
+        "accuracy": 98.6
+      },
+      {
+        "symbol": "o",
+        "correct": 499,
+        "samples": 500,
+        "accuracy": 99.8
+      },
+      {
+        "symbol": "p",
+        "correct": 497,
+        "samples": 500,
+        "accuracy": 99.4
+      },
+      {
+        "symbol": "q",
+        "correct": 485,
+        "samples": 500,
+        "accuracy": 97.0
+      },
+      {
+        "symbol": "r",
+        "correct": 487,
+        "samples": 500,
+        "accuracy": 97.4
+      },
+      {
+        "symbol": "s",
+        "correct": 496,
+        "samples": 500,
+        "accuracy": 99.2
+      },
+      {
+        "symbol": "t",
+        "correct": 498,
+        "samples": 500,
+        "accuracy": 99.6
+      },
+      {
+        "symbol": "u",
+        "correct": 489,
+        "samples": 500,
+        "accuracy": 97.8
+      },
+      {
+        "symbol": "v",
+        "correct": 498,
+        "samples": 500,
+        "accuracy": 99.6
+      },
+      {
+        "symbol": "w",
+        "correct": 500,
+        "samples": 500,
+        "accuracy": 100.0
+      },
+      {
+        "symbol": "x",
+        "correct": 499,
+        "samples": 500,
+        "accuracy": 99.8
+      },
+      {
+        "symbol": "y",
+        "correct": 496,
+        "samples": 500,
+        "accuracy": 99.2
+      }
+    ]
+  },
+  {
+    "epoch": 30,
+    "loss": 0.03221716630977133,
+    "validation": [
+      {
+        "symbol": "a",
+        "correct": 495,
+        "samples": 500,
+        "accuracy": 99.0
+      },
+      {
+        "symbol": "b",
+        "correct": 489,
+        "samples": 500,
+        "accuracy": 97.8
+      },
+      {
+        "symbol": "c",
+        "correct": 496,
+        "samples": 500,
+        "accuracy": 99.2
+      },
+      {
+        "symbol": "d",
+        "correct": 500,
+        "samples": 500,
+        "accuracy": 100.0
+      },
+      {
+        "symbol": "f",
+        "correct": 499,
+        "samples": 500,
+        "accuracy": 99.8
+      },
+      {
+        "symbol": "h",
+        "correct": 499,
+        "samples": 500,
+        "accuracy": 99.8
+      },
+      {
+        "symbol": "i",
+        "correct": 500,
+        "samples": 500,
+        "accuracy": 100.0
+      },
+      {
+        "symbol": "j",
+        "correct": 495,
+        "samples": 500,
+        "accuracy": 99.0
+      },
+      {
+        "symbol": "k",
+        "correct": 500,
+        "samples": 500,
+        "accuracy": 100.0
+      },
+      {
+        "symbol": "l",
+        "correct": 499,
+        "samples": 500,
+        "accuracy": 99.8
+      },
+      {
+        "symbol": "m",
+        "correct": 500,
+        "samples": 500,
+        "accuracy": 100.0
+      },
+      {
+        "symbol": "n",
+        "correct": 490,
+        "samples": 500,
+        "accuracy": 98.0
+      },
+      {
+        "symbol": "o",
+        "correct": 498,
+        "samples": 500,
+        "accuracy": 99.6
+      },
+      {
+        "symbol": "p",
+        "correct": 497,
+        "samples": 500,
+        "accuracy": 99.4
+      },
+      {
+        "symbol": "q",
+        "correct": 496,
+        "samples": 500,
+        "accuracy": 99.2
+      },
+      {
+        "symbol": "r",
+        "correct": 496,
+        "samples": 500,
+        "accuracy": 99.2
+      },
+      {
+        "symbol": "s",
+        "correct": 500,
+        "samples": 500,
+        "accuracy": 100.0
+      },
+      {
+        "symbol": "t",
+        "correct": 497,
+        "samples": 500,
+        "accuracy": 99.4
+      },
+      {
+        "symbol": "u",
+        "correct": 463,
+        "samples": 500,
+        "accuracy": 92.6
+      },
+      {
+        "symbol": "v",
+        "correct": 493,
+        "samples": 500,
+        "accuracy": 98.6
+      },
+      {
+        "symbol": "w",
+        "correct": 500,
+        "samples": 500,
+        "accuracy": 100.0
+      },
+      {
+        "symbol": "x",
+        "correct": 497,
+        "samples": 500,
+        "accuracy": 99.4
+      },
+      {
+        "symbol": "y",
+        "correct": 497,
+        "samples": 500,
+        "accuracy": 99.4
+      }
+    ]
+  }
+]

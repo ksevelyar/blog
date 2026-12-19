@@ -6,9 +6,9 @@ use std::sync::atomic::{AtomicUsize, Ordering};
 static NEXT_TEMPORARY_SITE_NUMBER: AtomicUsize = AtomicUsize::new(0);
 
 pub struct TemporarySite {
-    pub posts_directory: PathBuf,
-    pub output_directory: PathBuf,
-    root_directory: PathBuf,
+    posts: PathBuf,
+    pub output: PathBuf,
+    root: PathBuf,
 }
 
 impl TemporarySite {
@@ -35,14 +35,14 @@ impl TemporarySite {
         }
 
         Self {
-            posts_directory,
-            output_directory,
-            root_directory,
+            posts: posts_directory,
+            output: output_directory,
+            root: root_directory,
         }
     }
 
     pub fn write_post(&self, relative_post_path: &str, post_contents: &str) {
-        let post_path = self.posts_directory.join(relative_post_path);
+        let post_path = self.posts.join(relative_post_path);
         let post_directory = post_path
             .parent()
             .expect("the post path should have a parent directory");
@@ -52,29 +52,29 @@ impl TemporarySite {
 
     pub fn run_generator(&self) -> Output {
         Command::new(env!("CARGO_BIN_EXE_blog"))
-            .env("SOURCE", &self.posts_directory)
-            .env("OUTPUT", &self.output_directory)
+            .env("SOURCE", &self.posts)
+            .env("OUTPUT", &self.output)
             .env("SITE_URL", "https://ksevelyar.rusty-cluster.net")
             .output()
             .expect("the site generator process should start")
     }
 
     pub fn read_generated_file(&self, relative_file_path: &str) -> String {
-        fs::read_to_string(self.output_directory.join(relative_file_path))
+        fs::read_to_string(self.output.join(relative_file_path))
             .expect("the generated site file should be readable")
     }
 
     pub fn generated_file_exists(&self, relative_file_path: &str) -> bool {
-        self.output_directory.join(relative_file_path).is_file()
+        self.output.join(relative_file_path).is_file()
     }
 }
 
 impl Drop for TemporarySite {
     fn drop(&mut self) {
-        if let Err(cleanup_error) = fs::remove_dir_all(&self.root_directory) {
+        if let Err(cleanup_error) = fs::remove_dir_all(&self.root) {
             eprintln!(
                 "failed to remove temporary site directory {}: {cleanup_error}",
-                self.root_directory.display()
+                self.root.display()
             );
         }
     }

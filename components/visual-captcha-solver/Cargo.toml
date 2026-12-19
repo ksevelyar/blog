@@ -1,0 +1,26 @@
+[package]
+name = "visual-captcha-solver"
+version = "0.1.0"
+edition = "2024"
+autobins = false
+
+[features]
+training = ["burn/optim", "dep:rand", "dep:rand_chacha", "dep:serde", "dep:serde_json"]
+rocm = ["training", "burn/rocm"]
+
+[dependencies]
+burn = { version = "=0.22.1", default-features = false, features = ["std", "flex"] }
+
+[target.'cfg(not(target_arch = "wasm32"))'.dependencies]
+rand = { version = "0.9", optional = true }
+rand_chacha = { version = "0.9", optional = true }
+serde = { version = "1", features = ["derive"], optional = true }
+serde_json = { version = "1", optional = true }
+
+[[bin]]
+name = "training"
+required-features = ["training"]
+
+[lints.clippy]
+pedantic = { level = "warn", priority = -1 }
+missing_errors_doc = "allow"

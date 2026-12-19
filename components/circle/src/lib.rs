@@ -8,7 +8,7 @@ mod browser_component {
     use web_sys::{Element, Window};
 
     #[wasm_bindgen]
-    pub fn mount(mount_element: Element) -> Result<(), JsValue> {
+    pub fn mount(mount_element: &Element) -> Result<(), JsValue> {
         let browser_window = web_sys::window()
             .ok_or_else(|| JsValue::from_str("the browser window is unavailable"))?;
         let browser_document = browser_window
@@ -32,12 +32,14 @@ mod browser_component {
         svg_element.append_child(&circle_element)?;
         mount_element.append_child(&svg_element)?;
 
-        animate_circle_fill(browser_window, circle_element)
+        animate_circle_fill(&browser_window, circle_element)
     }
 
-    fn animate_circle_fill(browser_window: Window, circle_element: Element) -> Result<(), JsValue> {
-        let animation_callback: Rc<RefCell<Option<Closure<dyn FnMut(f64)>>>> =
-            Rc::new(RefCell::new(None));
+    fn animate_circle_fill(
+        browser_window: &Window,
+        circle_element: Element,
+    ) -> Result<(), JsValue> {
+        let animation_callback = Rc::new(RefCell::new(None::<Closure<dyn FnMut(f64)>>));
         let callback_reference = Rc::clone(&animation_callback);
         let animation_window = browser_window.clone();
 

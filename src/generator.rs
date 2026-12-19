@@ -1,5 +1,6 @@
 use std::collections::HashSet;
 use std::ffi::OsString;
+use std::fmt::Write as _;
 use std::fs;
 use std::path::{Path, PathBuf};
 
@@ -381,10 +382,12 @@ fn write_post_index(
         let post_title = escape_html(&post.title);
         let formatted_publication_timestamp =
             format_publication_timestamp(&post.publication_timestamp);
-        post_links.push_str(&format!(
-            "<div class=post-list__item><a class=post-list__link href=\"/{}/\">{post_title}</a><span class=post-list__date>{formatted_publication_timestamp}</span></div>\n",
+        writeln!(
+            post_links,
+            "<div class=post-list__item><a class=post-list__link href=\"/{}/\">{post_title}</a><span class=post-list__date>{formatted_publication_timestamp}</span></div>",
             escape_html(&post.slug)
-        ));
+        )
+        .expect("writing to a string should succeed");
     }
     let post_list_contents = format!(
         "\n<div class=blog__content>\n<div class=post-index__header><h1>Posts</h1><a class=post-index__rss href=\"/rss.xml\">RSS</a></div>\n<div class=post-list>\n{post_links}</div>\n</div>\n"

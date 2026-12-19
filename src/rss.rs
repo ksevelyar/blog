@@ -1,3 +1,4 @@
+use std::fmt::Write as _;
 use std::fs;
 use std::path::Path;
 
@@ -32,10 +33,12 @@ fn render(public_site_url: &str, posts: &[Post]) -> Result<String> {
                 ))
             })?;
         let post_html = escape_xml(&render_to_html(post));
-        feed_items.push_str(&format!(
-            "<item>\n<title>{}</title>\n<link>{post_url}</link>\n<guid isPermaLink=\"true\">{post_url}</guid>\n<pubDate>{publication_timestamp}</pubDate>\n<description>{post_html}</description>\n</item>\n",
+        writeln!(
+            feed_items,
+            "<item>\n<title>{}</title>\n<link>{post_url}</link>\n<guid isPermaLink=\"true\">{post_url}</guid>\n<pubDate>{publication_timestamp}</pubDate>\n<description>{post_html}</description>\n</item>",
             escape_xml(&post.title),
-        ));
+        )
+        .expect("writing to a string should succeed");
     }
 
     Ok(format!(

@@ -3,6 +3,12 @@ name = "circle-component"
 version = "0.1.0"
 edition = "2024"
 
+[lints.clippy]
+pedantic = { level = "warn", priority = -1 }
+missing_errors_doc = "allow"
+cast_possible_truncation = "allow"
+cast_sign_loss = "allow"
+
 [lib]
 crate-type = ["cdylib", "rlib"]
 name = "circle_component"

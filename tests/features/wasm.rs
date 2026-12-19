@@ -30,7 +30,7 @@ fn builds_and_embeds_circle_wasm_artifacts() {
 
     let generated_wasm_binary = fs::read(
         temporary_site
-            .output_directory
+            .output
             .join("assets/wasm/circle/circle_bg.wasm"),
     )
     .expect("the generated Wasm binary should be readable");

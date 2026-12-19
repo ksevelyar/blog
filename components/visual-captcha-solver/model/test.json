@@ -1,0 +1,140 @@
+[
+  {
+    "symbol": "a",
+    "correct": 987,
+    "samples": 1000,
+    "accuracy": 98.7
+  },
+  {
+    "symbol": "b",
+    "correct": 996,
+    "samples": 1000,
+    "accuracy": 99.6
+  },
+  {
+    "symbol": "c",
+    "correct": 991,
+    "samples": 1000,
+    "accuracy": 99.1
+  },
+  {
+    "symbol": "d",
+    "correct": 1000,
+    "samples": 1000,
+    "accuracy": 100.0
+  },
+  {
+    "symbol": "f",
+    "correct": 1000,
+    "samples": 1000,
+    "accuracy": 100.0
+  },
+  {
+    "symbol": "h",
+    "correct": 995,
+    "samples": 1000,
+    "accuracy": 99.5
+  },
+  {
+    "symbol": "i",
+    "correct": 1000,
+    "samples": 1000,
+    "accuracy": 100.0
+  },
+  {
+    "symbol": "j",
+    "correct": 998,
+    "samples": 1000,
+    "accuracy": 99.8
+  },
+  {
+    "symbol": "k",
+    "correct": 985,
+    "samples": 1000,
+    "accuracy": 98.5
+  },
+  {
+    "symbol": "l",
+    "correct": 999,
+    "samples": 1000,
+    "accuracy": 99.9
+  },
+  {
+    "symbol": "m",
+    "correct": 1000,
+    "samples": 1000,
+    "accuracy": 100.0
+  },
+  {
+    "symbol": "n",
+    "correct": 983,
+    "samples": 1000,
+    "accuracy": 98.3
+  },
+  {
+    "symbol": "o",
+    "correct": 995,
+    "samples": 1000,
+    "accuracy": 99.5
+  },
+  {
+    "symbol": "p",
+    "correct": 998,
+    "samples": 1000,
+    "accuracy": 99.8
+  },
+  {
+    "symbol": "q",
+    "correct": 978,
+    "samples": 1000,
+    "accuracy": 97.8
+  },
+  {
+    "symbol": "r",
+    "correct": 965,
+    "samples": 1000,
+    "accuracy": 96.5
+  },
+  {
+    "symbol": "s",
+    "correct": 982,
+    "samples": 1000,
+    "accuracy": 98.2
+  },
+  {
+    "symbol": "t",
+    "correct": 997,
+    "samples": 1000,
+    "accuracy": 99.7
+  },
+  {
+    "symbol": "u",
+    "correct": 973,
+    "samples": 1000,
+    "accuracy": 97.3
+  },
+  {
+    "symbol": "v",
+    "correct": 992,
+    "samples": 1000,
+    "accuracy": 99.2
+  },
+  {
+    "symbol": "w",
+    "correct": 993,
+    "samples": 1000,
+    "accuracy": 99.3
+  },
+  {
+    "symbol": "x",
+    "correct": 990,
+    "samples": 1000,
+    "accuracy": 99.0
+  },
+  {
+    "symbol": "y",
+    "correct": 992,
+    "samples": 1000,
+    "accuracy": 99.2
+  }
+]
